@@ -7,7 +7,6 @@ import {
   BookOpen,
   ExternalLink,
   Github,
-  Lightbulb,
   Lock,
   Sparkles,
 } from "lucide-react";
@@ -146,12 +145,6 @@ function ProjectCard({
               +{project.techStack.length - 5}
             </span>
           )}
-        </div>
-
-        {/* Reflection preview indicator */}
-        <div className="mt-4 inline-flex items-center gap-1.5 text-[0.76rem] font-medium text-[#86868b]">
-          <Lightbulb className="h-3.5 w-3.5 text-[#64d2ff]" />
-          <span>Includes What I Learned &amp; What&apos;s Next</span>
         </div>
 
         {/* Footer actions */}
