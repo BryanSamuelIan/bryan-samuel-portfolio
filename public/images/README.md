@@ -24,4 +24,12 @@ This portfolio **automatically discovers** any image placed inside `public/image
 - **Research:** `youtube-clickbait-paper`, `bca-ai-exploration`, `yucca-ai`, `cyberbullying-bilstm`, `movie-sentiment-analysis`, `news-headline-bigru`, `superhero-dialogue-hmm`, `diet-recommender`, `cervical-cancer-clustering`
 - **Web & Games:** `uc-entrepreneurial-test`, `skillhub`, `nusantara-kafe`, `flover`, `restaurant-management`
 
+## Volunteering Folder Slugs
+
+Drop photos for the **Volunteering** section into `public/images/volunteering/<slug>/` (same `cover.*` priority rule):
+
+- `beyond-guest-speaker`
+- `smak-frateran-ai-workshop`
+- `bebras-gerakan-pandai-lo`
+
 After dropping new images, rebuild/redeploy on Vercel (or push to GitHub) and they appear automatically — no code changes needed!

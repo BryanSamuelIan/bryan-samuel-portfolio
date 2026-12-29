@@ -83,6 +83,14 @@ export default function CommandPalette({
         action: () => onJumpSection("certifications"),
       },
       {
+        id: "nav-volunteering",
+        emoji: "🤝",
+        title: "Volunteering & Mentoring",
+        subtitle: "Guest speaking, AI workshops & BEBRAS LO",
+        category: "NAVIGATION",
+        action: () => onJumpSection("volunteering"),
+      },
+      {
         id: "nav-contact",
         emoji: "✉️",
         title: "Contact",

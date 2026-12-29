@@ -21,6 +21,7 @@ const NAV_LINKS = [
   { href: "#experience", label: "Experience" },
   { href: "#projects", label: "Projects" },
   { href: "#certifications", label: "Certifications" },
+  { href: "#volunteering", label: "Volunteering" },
   { href: "#contact", label: "Contact" },
 ];
 

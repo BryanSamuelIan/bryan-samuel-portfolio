@@ -80,3 +80,26 @@ export function getAllProjectImagesMap(slugs: string[]): Record<string, string[]
   }
   return map;
 }
+
+/**
+ * Automatically discovers all images inside `public/images/volunteering/<slug>/`.
+ * Naming a file `cover.*` or `01-*` places it first as the card cover image.
+ */
+export function getVolunteeringImages(slug: string): string[] {
+  const dir = path.join(process.cwd(), "public", "images", "volunteering", slug);
+  const files = readImagesInDir(dir);
+  return files.map(
+    (file) => `/images/volunteering/${encodeURIComponent(slug)}/${encodeURIComponent(file)}`
+  );
+}
+
+/**
+ * Builds a slug -> volunteering image URL list map on the server at build/request time.
+ */
+export function getVolunteeringImagesMap(slugs: string[]): Record<string, string[]> {
+  const map: Record<string, string[]> = {};
+  for (const slug of slugs) {
+    map[slug] = getVolunteeringImages(slug);
+  }
+  return map;
+}

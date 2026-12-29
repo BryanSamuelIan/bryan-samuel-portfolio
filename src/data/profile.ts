@@ -33,6 +33,18 @@ export interface CertificationItem {
   kind: "certification" | "publication";
 }
 
+export interface VolunteerItem {
+  slug: string;
+  role: string;
+  organization: string;
+  period: string;
+  cause: string;
+  impact: string;
+  emoji: string;
+  summary: string;
+  highlights: string[];
+}
+
 export const PROFILE = {
   monogram: "bryan.py",
   fullName: "Bryan Samuel",
@@ -73,21 +85,23 @@ export const PROFILE = {
       period: "Sep 2022 – Jul 2026",
     },
   ],
-  honorsAndSpeaking: [
+  honors: [
     {
       emoji: "🥇",
       title: "3× Best Academic Performance (2024, 2025, 2026)",
-      detail: "Highest GPA in Informatics 2022 cohort · Full Score Award (3rd Sem)",
+      detail:
+        "Highest GPA in Informatics 2022 cohort (3.94 GPA) · School of Information Technology, UC Surabaya",
+    },
+    {
+      emoji: "⭐",
+      title: "Full Score Achievement — Red Carpet Night 2024",
+      detail:
+        "Highest Term GPA in 3rd semester · School of Information Technology, UC Surabaya",
     },
     {
       emoji: "🏆",
-      title: "1st Winner — UC Rektor Cup 2025 Quiz",
-      detail: "Also 3rd Winner — SIFT Dean's Cup 2024 Cerdas Cermat",
-    },
-    {
-      emoji: "🎤",
-      title: "Guest Speaker — BEYOND (Sep 2026) & SMAK Frateran",
-      detail: "Taught 200+ Informatics students about AI engineering & 30+ students on ML",
+      title: "1st Winner — UC Rektor Cup 2025 & 3rd Winner — SIFT Dean's Cup 2024",
+      detail: "Team IMT Quiz Competition (Cerdas Cermat)",
     },
   ],
 };
@@ -268,5 +282,55 @@ export const CERTIFICATIONS: CertificationItem[] = [
       "Advanced C1 English proficiency across grammar, vocabulary, reading, and listening comprehension.",
     linkLabel: "Verify Credential ↗",
     linkUrl: "https://englishscore.com/verify",
+  },
+];
+
+export const VOLUNTEERING: VolunteerItem[] = [
+  {
+    slug: "beyond-guest-speaker",
+    role: "Guest Speaker — BEYOND: Inspiring Futures, Shaping Impact",
+    organization: "Universitas Ciputra Surabaya",
+    period: "Sep 2026",
+    cause: "Science and Technology",
+    impact: "200+ Informatics Students",
+    emoji: "🎤",
+    summary:
+      "Delivered the talk \"How to Succeed as an IT Professional in the AI Era\", sharing BCA internship insights and practical frameworks for choosing production AI architectures.",
+    highlights: [
+      "Agentic AI vs. traditional generative AI — when tool-using agents outperform conventional Q&A systems.",
+      "On-premises vs. cloud deployment — balancing data privacy, security, scalability, maintenance, and cost.",
+      "Local device vs. local server vs. hosted server — selecting environments by latency, compute, and operations.",
+      "Business-driven AI adoption — aligning architecture choices with real business needs over hype.",
+    ],
+  },
+  {
+    slug: "smak-frateran-ai-workshop",
+    role: "Guest Speaker — Create Your First AI App Using Teachable Machine",
+    organization: "Universitas Ciputra Surabaya · SMAK Frateran Surabaya",
+    period: "Dec 2024",
+    cause: "Education",
+    impact: "30+ High School Students",
+    emoji: "🤖",
+    summary:
+      "Volunteer speaker introducing high school students to Machine Learning fundamentals and guiding them hands-on to build their first AI-powered models.",
+    highlights: [
+      "Explored Machine Learning basics and real-world AI applications in an accessible, engaging session.",
+      "Conducted a hands-on workshop guiding students to train and test their first AI apps with Teachable Machine.",
+    ],
+  },
+  {
+    slug: "bebras-gerakan-pandai-lo",
+    role: "Liaison Officer — BEBRAS Biro UC (Gerakan PANDAI)",
+    organization: "Universitas Ciputra Surabaya",
+    period: "Oct 2023",
+    cause: "Education",
+    impact: "East Java High School Teachers",
+    emoji: "🤝",
+    summary:
+      "Served as Liaison Officer supporting computational thinking training for high school Informatics teachers across East Java.",
+    highlights: [
+      "Supported \"Pelatihan Gerakan PANDAI Computational Thinking untuk Guru-Guru SMA/SMK MGMP Informatika se-Jawa Timur\".",
+      "Assisted educators across East Java in adopting computational thinking practices for classroom teaching.",
+    ],
   },
 ];

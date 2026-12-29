@@ -97,7 +97,7 @@ export default function AboutBento() {
           </div>
         </motion.article>
 
-        {/* Key Highlights & Speaking */}
+        {/* Honors */}
         <motion.article
           initial={{ opacity: 0, y: 18 }}
           whileInView={{ opacity: 1, y: 0 }}
@@ -106,10 +106,10 @@ export default function AboutBento() {
           className="glass-card rounded-[24px] p-7 lg:col-span-6"
         >
           <h3 className="flex items-center gap-2.5 text-[1.15rem] font-semibold text-[#f5f5f7]">
-            <span aria-hidden="true">🏆</span> Honors &amp; Speaking
+            <span aria-hidden="true">🏆</span> Honors
           </h3>
           <ul className="mt-5 space-y-4">
-            {PROFILE.honorsAndSpeaking.map((item) => (
+            {PROFILE.honors.map((item) => (
               <li
                 key={item.title}
                 className="flex items-start gap-3.5 rounded-2xl border border-white/[0.06] bg-white/[0.02] p-4"

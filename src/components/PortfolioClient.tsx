@@ -12,16 +12,19 @@ import ProjectModal from "@/components/ProjectModal";
 import ProjectsShowcase from "@/components/ProjectsShowcase";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
+import VolunteeringSection from "@/components/VolunteeringSection";
 import type { Project, ProjectSectionId } from "@/data/projects";
 
 interface PortfolioClientProps {
   profileImage: string | null;
   imagesMap: Record<string, string[]>;
+  volunteeringImagesMap: Record<string, string[]>;
 }
 
 export default function PortfolioClient({
   profileImage,
   imagesMap,
+  volunteeringImagesMap,
 }: PortfolioClientProps) {
   const [commandOpen, setCommandOpen] = useState(false);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
@@ -70,6 +73,7 @@ export default function PortfolioClient({
           onSelectProject={setSelectedProject}
         />
         <CertificationsSection />
+        <VolunteeringSection imagesMap={volunteeringImagesMap} />
       </main>
 
       <ContactFooter />
