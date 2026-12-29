@@ -34,7 +34,7 @@ export interface CertificationItem {
 }
 
 export const PROFILE = {
-  monogram: "<BS>",
+  monogram: "bryan.py",
   fullName: "Bryan Samuel",
   displayName: "Bryan Samuel",
   headline: "AI Engineer · Agentic Workflows · NLP & iOS Developer",

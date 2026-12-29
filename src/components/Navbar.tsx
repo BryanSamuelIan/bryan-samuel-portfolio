@@ -59,9 +59,7 @@ export default function Navbar({ onOpenCommand }: NavbarProps) {
             className="text-[1.3rem] font-bold tracking-[-0.03em] text-[#f5f5f7] transition-opacity hover:opacity-85"
             aria-label="Bryan Samuel home"
           >
-            <span className="text-gradient">&lt;</span>
-            BS
-            <span className="text-gradient">&gt;</span>
+            bryan<span className="text-gradient">.py</span>
           </a>
 
           {/* Desktop Navigation */}
@@ -138,8 +136,7 @@ export default function Navbar({ onOpenCommand }: NavbarProps) {
         >
           <div className="flex items-center justify-between border-b border-white/[0.08] pb-4">
             <span className="text-lg font-bold tracking-tight text-[#f5f5f7]">
-              <span className="text-gradient">&lt;</span>BS
-              <span className="text-gradient">&gt;</span>
+              bryan<span className="text-gradient">.py</span>
             </span>
             <button
               type="button"
