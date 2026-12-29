@@ -2,7 +2,12 @@
 
 import { useEffect, useMemo, useRef, useState } from "react";
 import { CornerDownLeft, Lock, Search } from "lucide-react";
-import { PROJECTS, type Project, type ProjectSectionId } from "@/data/projects";
+import {
+  PROJECT_TAG_MAP,
+  PROJECTS,
+  type Project,
+  type ProjectTagId,
+} from "@/data/projects";
 
 interface CommandItem {
   id: string;
@@ -17,7 +22,7 @@ interface CommandItem {
 interface CommandPaletteProps {
   open: boolean;
   onClose: () => void;
-  onJumpSection: (anchorId: string, filter?: "all" | ProjectSectionId) => void;
+  onJumpSection: (anchorId: string, filter?: "all" | ProjectTagId) => void;
   onSelectProject: (project: Project) => void;
 }
 
@@ -53,10 +58,42 @@ export default function CommandPalette({
       {
         id: "nav-apple",
         emoji: "🍎",
-        title: "Apple Ecosystem Projects",
-        subtitle: "Jump to iOS & macOS builds",
+        title: "Apple Developer Academy Projects",
+        subtitle: "Jump to Academy iOS & macOS builds",
         category: "NAVIGATION",
-        action: () => onJumpSection("projects", "apple"),
+        action: () => onJumpSection("projects", "apple-academy"),
+      },
+      {
+        id: "nav-ios",
+        emoji: "📱",
+        title: "iOS Dev Projects",
+        subtitle: "Filter Swift, SwiftUI & Core ML apps",
+        category: "NAVIGATION",
+        action: () => onJumpSection("projects", "ios-dev"),
+      },
+      {
+        id: "nav-ai-ds",
+        emoji: "🤖",
+        title: "AI & Data Science Projects",
+        subtitle: "Filter LLMs, RAG, CV & ML projects",
+        category: "NAVIGATION",
+        action: () => onJumpSection("projects", "ai-data-science"),
+      },
+      {
+        id: "nav-software",
+        emoji: "💻",
+        title: "Software Dev Projects",
+        subtitle: "Filter full-stack, API & app builds",
+        category: "NAVIGATION",
+        action: () => onJumpSection("projects", "software-dev"),
+      },
+      {
+        id: "nav-game",
+        emoji: "🎮",
+        title: "Game Dev Projects",
+        subtitle: "Filter SpriteKit & Unity games",
+        category: "NAVIGATION",
+        action: () => onJumpSection("projects", "game-dev"),
       },
       {
         id: "nav-bca",
@@ -112,7 +149,9 @@ export default function CommandPalette({
       id: `proj-${p.slug}`,
       emoji: p.iconEmoji,
       title: p.title,
-      subtitle: `${p.organization} · ${p.techStack.slice(0, 3).join(", ")}`,
+      subtitle: `${p.organization} · ${p.tags
+        .map((t) => PROJECT_TAG_MAP[t].label)
+        .join(", ")}`,
       category:
         p.section === "apple"
           ? "APPLE"

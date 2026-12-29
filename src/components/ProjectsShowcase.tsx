@@ -13,12 +13,14 @@ import {
 } from "lucide-react";
 import {
   PROJECT_SECTIONS,
+  PROJECT_TAG_MAP,
+  PROJECT_TAGS,
   PROJECTS,
   type Project,
-  type ProjectSectionId,
+  type ProjectTagId,
 } from "@/data/projects";
 
-type FilterValue = "all" | ProjectSectionId;
+type FilterValue = "all" | ProjectTagId;
 
 interface ProjectsShowcaseProps {
   imagesMap: Record<string, string[]>;
@@ -30,11 +32,15 @@ interface ProjectsShowcaseProps {
 function ProjectCard({
   project,
   images,
+  activeFilter,
   onSelect,
+  onTagClick,
 }: {
   project: Project;
   images: string[];
+  activeFilter: FilterValue;
   onSelect: (project: Project) => void;
+  onTagClick: (tag: ProjectTagId) => void;
 }) {
   const coverImage = images[0];
 
@@ -109,6 +115,29 @@ function ProjectCard({
         <p className="mt-1 text-[0.8rem] text-[#86868b]">
           {project.organization} · {project.period}
         </p>
+
+        {/* Clickable Domain Tags */}
+        <div className="mt-3 flex flex-wrap gap-1.5">
+          {project.tags.map((tagId) => {
+            const tag = PROJECT_TAG_MAP[tagId];
+            const isSelected = activeFilter === tagId;
+            return (
+              <button
+                key={tagId}
+                type="button"
+                onClick={() => onTagClick(tagId)}
+                className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-0.5 text-[0.7rem] font-medium transition ${
+                  isSelected
+                    ? "border-[#2997ff]/60 bg-[#0071e3]/25 text-[#f5f5f7]"
+                    : "border-white/[0.08] bg-white/[0.03] text-[#a1a1a6] hover:border-[#2997ff]/40 hover:text-[#64d2ff]"
+                }`}
+              >
+                <span aria-hidden="true">{tag.emoji}</span>
+                {tag.label}
+              </button>
+            );
+          })}
+        </div>
 
         <p className="mt-3 line-clamp-3 text-[0.93rem] leading-[1.65] text-[#a1a1a6]">
           {project.shortDescription}
@@ -217,16 +246,18 @@ export default function ProjectsShowcase({
 
   const counts = useMemo(() => {
     const c: Record<string, number> = { all: PROJECTS.length };
-    for (const sec of PROJECT_SECTIONS) {
-      c[sec.id] = PROJECTS.filter((p) => p.section === sec.id).length;
+    for (const tag of PROJECT_TAGS) {
+      c[tag.id] = PROJECTS.filter((p) => p.tags.includes(tag.id)).length;
     }
     return c;
   }, []);
 
-  const visibleSections =
+  const selectedTagMeta =
+    activeFilter === "all" ? null : PROJECT_TAG_MAP[activeFilter];
+  const filteredProjects =
     activeFilter === "all"
-      ? PROJECT_SECTIONS
-      : PROJECT_SECTIONS.filter((sec) => sec.id === activeFilter);
+      ? []
+      : PROJECTS.filter((p) => p.tags.includes(activeFilter));
 
   return (
     <section
@@ -241,11 +272,13 @@ export default function ProjectsShowcase({
           <h2 className="mt-3 text-[2rem] font-bold tracking-[-0.025em] text-[#f5f5f7] sm:text-[2.45rem]">
             Projects by <span className="text-gradient">Domain</span>
           </h2>
-          <p className="mt-2 max-w-[660px] text-[0.98rem] text-[#a1a1a6]">
-            Organized across Apple Ecosystem, PT Bank Central Asia Tbk (NDA-censored),
-            AI Research, and Web/Games — click any project to read full architecture,
-            <span className="text-[#f5f5f7]"> What I Learned</span>, and
-            <span className="text-[#f5f5f7]"> What&apos;s Next</span>.
+          <p className="mt-2 max-w-[680px] text-[0.98rem] text-[#a1a1a6]">
+            Each project is linked to multiple domain tags across iOS Dev, Game
+            Dev, Software Dev, AI &amp; Data Science, Apple Developer Academy,
+            BCA (NDA-censored), and Research — click any tag or project to
+            explore architecture,{" "}
+            <span className="text-[#f5f5f7]">What I Learned</span>, and{" "}
+            <span className="text-[#f5f5f7]">What&apos;s Next</span>.
           </p>
         </div>
 
@@ -265,8 +298,8 @@ export default function ProjectsShowcase({
           </p>
           <ul className="mt-2 list-disc space-y-1 pl-5 text-[#a1a1a6]">
             <li>
-              <strong className="text-[#f5f5f7]">Drop images:</strong> Place screenshots
-              inside{" "}
+              <strong className="text-[#f5f5f7]">Drop images:</strong> Place
+              screenshots inside{" "}
               <code className="rounded bg-white/10 px-1.5 py-0.5 text-[0.82rem] text-[#64d2ff]">
                 public/images/projects/&lt;slug&gt;/
               </code>{" "}
@@ -294,18 +327,18 @@ export default function ProjectsShowcase({
         </div>
       )}
 
-      {/* Segmented Pill Category Filter Bar */}
+      {/* Multi-Tag Segmented Pill Filter Bar */}
       <div
         className="mt-8 flex flex-wrap items-center gap-2 rounded-2xl border border-white/[0.08] bg-white/[0.025] p-2 backdrop-blur-xl"
         role="tablist"
-        aria-label="Filter projects by domain"
+        aria-label="Filter projects by domain tag"
       >
         <button
           type="button"
           role="tab"
           aria-selected={activeFilter === "all"}
           onClick={() => onFilterChange("all")}
-          className={`rounded-full px-4 py-2 text-[0.86rem] font-semibold transition-all ${
+          className={`rounded-full px-4 py-2 text-[0.84rem] font-semibold transition-all ${
             activeFilter === "all"
               ? "bg-[#0071e3] text-[#f5f5f7] shadow-[0_4px_18px_rgba(0,113,227,0.4)]"
               : "text-[#a1a1a6] hover:bg-white/[0.06] hover:text-[#f5f5f7]"
@@ -314,71 +347,104 @@ export default function ProjectsShowcase({
           All ({counts.all})
         </button>
 
-        {PROJECT_SECTIONS.map((sec) => {
-          const isActive = activeFilter === sec.id;
+        {PROJECT_TAGS.map((tag) => {
+          const isActive = activeFilter === tag.id;
           return (
             <button
-              key={sec.id}
+              key={tag.id}
               type="button"
               role="tab"
               aria-selected={isActive}
-              onClick={() => onFilterChange(sec.id)}
-              className={`inline-flex items-center gap-1.5 rounded-full px-4 py-2 text-[0.86rem] font-semibold transition-all ${
+              onClick={() => onFilterChange(tag.id)}
+              className={`inline-flex items-center gap-1.5 rounded-full px-3.5 py-2 text-[0.84rem] font-semibold transition-all ${
                 isActive
                   ? "bg-[#0071e3] text-[#f5f5f7] shadow-[0_4px_18px_rgba(0,113,227,0.4)]"
                   : "text-[#a1a1a6] hover:bg-white/[0.06] hover:text-[#f5f5f7]"
               }`}
             >
-              <span aria-hidden="true">{sec.emoji}</span>
-              <span>{sec.label}</span>
-              <span className="text-[0.76rem] opacity-75">
-                ({counts[sec.id]})
+              <span aria-hidden="true">{tag.emoji}</span>
+              <span>{tag.label}</span>
+              <span className="text-[0.75rem] opacity-75">
+                ({counts[tag.id]})
               </span>
             </button>
           );
         })}
       </div>
 
-      {/* Distinct Section Groups */}
-      <div className="mt-12 space-y-20">
-        {visibleSections.map((sec) => {
-          const sectionProjects = PROJECTS.filter((p) => p.section === sec.id);
-          return (
-            <div
-              key={sec.id}
-              id={sec.anchorId}
-              className="scroll-mt-28"
-            >
-              <div className="mb-7 flex flex-col gap-2 border-b border-white/[0.08] pb-5 sm:flex-row sm:items-end sm:justify-between">
-                <div>
-                  <h3 className="flex items-center gap-2.5 text-[1.5rem] font-bold tracking-[-0.02em] text-[#f5f5f7] sm:text-[1.75rem]">
-                    <span aria-hidden="true">{sec.emoji}</span>
-                    {sec.title}
-                  </h3>
-                  <p className="mt-1.5 max-w-[760px] text-[0.94rem] text-[#86868b]">
-                    {sec.subtitle}
-                  </p>
+      {/* Content View: Grouped when All, Focused Multi-Tag Grid when Filtered */}
+      {activeFilter === "all" ? (
+        <div className="mt-12 space-y-20">
+          {PROJECT_SECTIONS.map((sec) => {
+            const sectionProjects = PROJECTS.filter((p) => p.section === sec.id);
+            return (
+              <div key={sec.id} id={sec.anchorId} className="scroll-mt-28">
+                <div className="mb-7 flex flex-col gap-2 border-b border-white/[0.08] pb-5 sm:flex-row sm:items-end sm:justify-between">
+                  <div>
+                    <h3 className="flex items-center gap-2.5 text-[1.5rem] font-bold tracking-[-0.02em] text-[#f5f5f7] sm:text-[1.75rem]">
+                      <span aria-hidden="true">{sec.emoji}</span>
+                      {sec.title}
+                    </h3>
+                    <p className="mt-1.5 max-w-[760px] text-[0.94rem] text-[#86868b]">
+                      {sec.subtitle}
+                    </p>
+                  </div>
+                  <span className="shrink-0 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-[0.78rem] font-medium text-[#a1a1a6]">
+                    {sectionProjects.length}{" "}
+                    {sectionProjects.length === 1 ? "project" : "projects"}
+                  </span>
                 </div>
-                <span className="shrink-0 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-[0.78rem] font-medium text-[#a1a1a6]">
-                  {sectionProjects.length}{" "}
-                  {sectionProjects.length === 1 ? "project" : "projects"}
-                </span>
-              </div>
 
-              <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
-                {sectionProjects.map((project) => (
-                  <ProjectCard
-                    key={project.slug}
-                    project={project}
-                    images={imagesMap[project.slug] ?? []}
-                    onSelect={onSelectProject}
-                  />
-                ))}
+                <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+                  {sectionProjects.map((project) => (
+                    <ProjectCard
+                      key={project.slug}
+                      project={project}
+                      images={imagesMap[project.slug] ?? []}
+                      activeFilter={activeFilter}
+                      onSelect={onSelectProject}
+                      onTagClick={(tag) => onFilterChange(tag)}
+                    />
+                  ))}
+                </div>
               </div>
+            );
+          })}
+        </div>
+      ) : (
+        selectedTagMeta && (
+          <div className="mt-12 scroll-mt-28">
+            <div className="mb-7 flex flex-col gap-2 border-b border-white/[0.08] pb-5 sm:flex-row sm:items-end sm:justify-between">
+              <div>
+                <h3 className="flex items-center gap-2.5 text-[1.5rem] font-bold tracking-[-0.02em] text-[#f5f5f7] sm:text-[1.75rem]">
+                  <span aria-hidden="true">{selectedTagMeta.emoji}</span>
+                  {selectedTagMeta.title}
+                </h3>
+                <p className="mt-1.5 max-w-[760px] text-[0.94rem] text-[#86868b]">
+                  {selectedTagMeta.subtitle}
+                </p>
+              </div>
+              <span className="shrink-0 rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-[0.78rem] font-medium text-[#a1a1a6]">
+                {filteredProjects.length}{" "}
+                {filteredProjects.length === 1 ? "project" : "projects"}
+              </span>
             </div>
-          );
-        })}
-      </div>
+
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2">
+              {filteredProjects.map((project) => (
+                <ProjectCard
+                  key={project.slug}
+                  project={project}
+                  images={imagesMap[project.slug] ?? []}
+                  activeFilter={activeFilter}
+                  onSelect={onSelectProject}
+                  onTagClick={(tag) => onFilterChange(tag)}
+                />
+              ))}
+            </div>
+          </div>
+        )
+      )}
     </section>
   );
 }

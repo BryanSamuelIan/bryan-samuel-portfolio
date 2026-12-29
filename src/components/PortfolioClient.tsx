@@ -14,7 +14,7 @@ import ProjectsShowcase from "@/components/ProjectsShowcase";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
 import ScrollToTopButton from "@/components/ScrollToTopButton";
 import VolunteeringSection from "@/components/VolunteeringSection";
-import type { Project, ProjectSectionId } from "@/data/projects";
+import type { Project, ProjectTagId } from "@/data/projects";
 
 interface PortfolioClientProps {
   profileImage: string | null;
@@ -29,7 +29,7 @@ export default function PortfolioClient({
 }: PortfolioClientProps) {
   const [commandOpen, setCommandOpen] = useState(false);
   const [selectedProject, setSelectedProject] = useState<Project | null>(null);
-  const [activeFilter, setActiveFilter] = useState<"all" | ProjectSectionId>(
+  const [activeFilter, setActiveFilter] = useState<"all" | ProjectTagId>(
     "all"
   );
 
@@ -46,7 +46,7 @@ export default function PortfolioClient({
   }, []);
 
   const handleJumpSection = useCallback(
-    (anchorId: string, filter?: "all" | ProjectSectionId) => {
+    (anchorId: string, filter?: "all" | ProjectTagId) => {
       if (filter) {
         setActiveFilter(filter);
       }

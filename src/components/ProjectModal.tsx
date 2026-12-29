@@ -13,7 +13,7 @@ import {
   X,
 } from "lucide-react";
 import { PROJECT_REFLECTIONS } from "@/data/project-reflections";
-import type { Project } from "@/data/projects";
+import { PROJECT_TAG_MAP, type Project } from "@/data/projects";
 
 interface ProjectModalProps {
   project: Project | null;
@@ -151,6 +151,25 @@ export default function ProjectModal({
                   <p className="mt-1 text-[0.94rem] font-medium text-[#f5f5f7]">
                     {project.role}
                   </p>
+                </div>
+                <div>
+                  <p className="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-[#86868b]">
+                    Domains
+                  </p>
+                  <div className="mt-2 flex flex-wrap gap-1.5">
+                    {project.tags.map((tagId) => {
+                      const tag = PROJECT_TAG_MAP[tagId];
+                      return (
+                        <span
+                          key={tagId}
+                          className="inline-flex items-center gap-1 rounded-full border border-[#2997ff]/25 bg-[#2997ff]/10 px-2.5 py-0.5 text-[0.72rem] font-medium text-[#64d2ff]"
+                        >
+                          <span aria-hidden="true">{tag.emoji}</span>
+                          {tag.label}
+                        </span>
+                      );
+                    })}
+                  </div>
                 </div>
                 <div>
                   <p className="text-[0.7rem] font-semibold uppercase tracking-[0.14em] text-[#86868b]">

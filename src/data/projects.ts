@@ -1,5 +1,87 @@
 export type ProjectSectionId = "apple" | "bca" | "research" | "web-games";
 
+export type ProjectTagId =
+  | "apple-academy"
+  | "bca"
+  | "research"
+  | "ai-data-science"
+  | "ios-dev"
+  | "software-dev"
+  | "game-dev";
+
+export interface ProjectTagMeta {
+  id: ProjectTagId;
+  emoji: string;
+  label: string;
+  title: string;
+  subtitle: string;
+}
+
+export const PROJECT_TAGS: ProjectTagMeta[] = [
+  {
+    id: "ios-dev",
+    emoji: "📱",
+    label: "iOS Dev",
+    title: "iOS & Apple Platform Development",
+    subtitle:
+      "Native Swift, SwiftUI, Core ML, SpriteKit, MapKit, and CloudKit applications shipped for iOS, iPadOS, and macOS.",
+  },
+  {
+    id: "game-dev",
+    emoji: "🎮",
+    label: "Game Dev",
+    title: "Game Development",
+    subtitle:
+      "Interactive puzzle, educational, and 2D simulation games built with SpriteKit, SwiftUI, and Unity (C#).",
+  },
+  {
+    id: "software-dev",
+    emoji: "💻",
+    label: "Software Dev",
+    title: "Software Engineering & Full-Stack",
+    subtitle:
+      "Production mobile apps, REST APIs, Streamlit tools, Laravel platforms, and cross-platform software systems.",
+  },
+  {
+    id: "ai-data-science",
+    emoji: "🤖",
+    label: "AI & Data Science",
+    title: "AI & Data Science",
+    subtitle:
+      "Agentic workflows, RAG pipelines, on-premise & on-device LLMs, computer vision, NLP, and ML research.",
+  },
+  {
+    id: "apple-academy",
+    emoji: "🍎",
+    label: "Apple Developer Academy",
+    title: "Apple Developer Academy @ UC Surabaya",
+    subtitle:
+      "Challenge-Based Learning apps designed, engineered, and shipped during my 2026 cohort at Apple Developer Academy.",
+  },
+  {
+    id: "bca",
+    emoji: "🏦",
+    label: "BCA",
+    title: "PT Bank Central Asia Tbk (BCA)",
+    subtitle:
+      "Enterprise Generative AI & Agentic systems built during my internship under Group Strategic IT. Internal app names are censored and source code is confidential under NDA.",
+  },
+  {
+    id: "research",
+    emoji: "🔬",
+    label: "Research",
+    title: "Research & Experiments",
+    subtitle:
+      "Peer-reviewed IJCCS publication, enterprise R&D benchmarking, NLP deep learning, and unsupervised ML studies.",
+  },
+];
+
+export const PROJECT_TAG_MAP: Record<ProjectTagId, ProjectTagMeta> =
+  Object.fromEntries(PROJECT_TAGS.map((t) => [t.id, t])) as Record<
+    ProjectTagId,
+    ProjectTagMeta
+  >;
+
 export interface ProjectLinks {
   github?: string;
   secondaryGithub?: { label: string; url: string };
@@ -13,6 +95,7 @@ export interface Project {
   slug: string;
   title: string;
   section: ProjectSectionId;
+  tags: ProjectTagId[];
   organization: string;
   period: string;
   role: string;
@@ -82,6 +165,7 @@ export const PROJECTS: Project[] = [
     slug: "lume-style",
     title: "Lume Style — AI Stylist for Female",
     section: "apple",
+    tags: ["apple-academy", "ios-dev", "ai-data-science", "software-dev"],
     organization: "Apple Developer Academy @ UC Surabaya",
     period: "Sep 2026 – Dec 2026",
     role: "Project Manager & Tech Lead (Team of 5)",
@@ -120,6 +204,7 @@ export const PROJECTS: Project[] = [
     slug: "doglens",
     title: "DogLens — Multi-Dog Breed Detector",
     section: "apple",
+    tags: ["apple-academy", "ios-dev", "ai-data-science", "software-dev"],
     organization: "Apple Developer Academy @ UC Surabaya (Solo)",
     period: "Aug 2026 – Sep 2026",
     role: "Solo Developer (End-to-End)",
@@ -161,6 +246,7 @@ export const PROJECTS: Project[] = [
     slug: "naendi",
     title: "Naendi — Surabaya Place & Food Finder",
     section: "apple",
+    tags: ["apple-academy", "ios-dev", "software-dev"],
     organization: "Apple Developer Academy @ UC Surabaya",
     period: "Jun 2026 – Aug 2026",
     role: "Project Manager & iOS Developer (Team of 5)",
@@ -197,6 +283,7 @@ export const PROJECTS: Project[] = [
     slug: "behind-the-reefs",
     title: "Behind The Reefs — Underwater Puzzle Game",
     section: "apple",
+    tags: ["apple-academy", "ios-dev", "game-dev"],
     organization: "Apple Developer Academy @ UC Surabaya",
     period: "Apr 2026 – Jun 2026",
     role: "iOS Developer / Programmer",
@@ -232,6 +319,7 @@ export const PROJECTS: Project[] = [
     slug: "connecta",
     title: "ConnectA — Team Bonding App",
     section: "apple",
+    tags: ["apple-academy", "ios-dev", "software-dev"],
     organization: "Apple Developer Academy @ UC Surabaya",
     period: "Mar 2026 – Apr 2026",
     role: "iOS Developer",
@@ -257,6 +345,7 @@ export const PROJECTS: Project[] = [
     slug: "lingoquest",
     title: "LingoQuest — English Learning Game",
     section: "apple",
+    tags: ["ios-dev", "game-dev", "software-dev"],
     organization: "Universitas Ciputra Surabaya",
     period: "Apr 2024 – May 2024",
     role: "Apple Platform Developer",
@@ -283,6 +372,7 @@ export const PROJECTS: Project[] = [
     slug: "bca-learning-assistant",
     title: "Enterprise Learning & Training AI Assistant",
     section: "bca",
+    tags: ["bca", "ai-data-science", "software-dev"],
     organization: "PT Bank Central Asia Tbk (BCA)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — Generative AI Engineer",
@@ -309,6 +399,7 @@ export const PROJECTS: Project[] = [
     slug: "bca-agentic-networking",
     title: "Agentic Server & Network Log Diagnostics Assistant",
     section: "bca",
+    tags: ["bca", "ai-data-science", "software-dev"],
     organization: "PT Bank Central Asia Tbk (BCA)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — Generative AI Engineer",
@@ -335,6 +426,7 @@ export const PROJECTS: Project[] = [
     slug: "bca-ocr-checklist",
     title: "Agentic OCR Compliance Checklist Verifier",
     section: "bca",
+    tags: ["bca", "ai-data-science", "software-dev"],
     organization: "PT Bank Central Asia Tbk (BCA)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — Generative AI Engineer",
@@ -360,6 +452,7 @@ export const PROJECTS: Project[] = [
     slug: "bca-multimodal-tts",
     title: "Multimodal TTS & Internal LLM Gateway Integration",
     section: "bca",
+    tags: ["bca", "ai-data-science", "software-dev", "research"],
     organization: "PT Bank Central Asia Tbk (BCA)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — Generative AI Engineer",
@@ -387,6 +480,7 @@ export const PROJECTS: Project[] = [
     slug: "youtube-clickbait-paper",
     title: "Detecting YouTube Clickbait with Transformer Models",
     section: "research",
+    tags: ["research", "ai-data-science"],
     organization: "IJCCS — Peer-Reviewed Publication",
     period: "Published Oct 31, 2025",
     role: "Author / ML Researcher",
@@ -411,6 +505,7 @@ export const PROJECTS: Project[] = [
     slug: "bca-ai-exploration",
     title: "Enterprise AI R&D: News Scraping & Agentic Platforms",
     section: "research",
+    tags: ["bca", "research", "ai-data-science"],
     organization: "PT Bank Central Asia Tbk (Exploration Track)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — AI Researcher",
@@ -436,6 +531,7 @@ export const PROJECTS: Project[] = [
     slug: "yucca-ai",
     title: "Yucca AI — 3D Voice-Interactive RAG Assistant",
     section: "research",
+    tags: ["ai-data-science", "research", "software-dev"],
     organization: "Universitas Ciputra Surabaya",
     period: "Nov 2024 – Jan 2025",
     role: "Web Scraper & LLM/RAG Developer",
@@ -460,6 +556,7 @@ export const PROJECTS: Project[] = [
     slug: "cyberbullying-bilstm",
     title: "Cyberbullying Tweet Detection (BiLSTM)",
     section: "research",
+    tags: ["research", "ai-data-science"],
     organization: "Universitas Ciputra Surabaya",
     period: "Dec 2024 – Jan 2025",
     role: "ML / NLP Developer",
@@ -484,6 +581,7 @@ export const PROJECTS: Project[] = [
     slug: "movie-sentiment-analysis",
     title: "Movie Review Sentiment Analysis (50K Reviews)",
     section: "research",
+    tags: ["research", "ai-data-science"],
     organization: "Universitas Ciputra Surabaya",
     period: "Feb 2025 – Mar 2025",
     role: "NLP Developer",
@@ -508,6 +606,7 @@ export const PROJECTS: Project[] = [
     slug: "news-headline-bigru",
     title: "News Headline Next-Word Generator (Bi-GRU)",
     section: "research",
+    tags: ["research", "ai-data-science"],
     organization: "Universitas Ciputra Surabaya",
     period: "May 2025 – Jun 2025",
     role: "Deep Learning Developer",
@@ -532,6 +631,7 @@ export const PROJECTS: Project[] = [
     slug: "superhero-dialogue-hmm",
     title: "Superhero Dialogue Autocomplete (HMM)",
     section: "research",
+    tags: ["research", "ai-data-science"],
     organization: "Universitas Ciputra Surabaya",
     period: "Mar 2025 – Apr 2025",
     role: "NLP Developer",
@@ -556,6 +656,7 @@ export const PROJECTS: Project[] = [
     slug: "diet-recommender",
     title: "Calorie-Aware Diet Recommender System",
     section: "research",
+    tags: ["research", "ai-data-science"],
     organization: "Universitas Ciputra Surabaya",
     period: "Nov 2024 – Jan 2025",
     role: "Data Engineer & ML Developer",
@@ -580,6 +681,7 @@ export const PROJECTS: Project[] = [
     slug: "cervical-cancer-clustering",
     title: "Cervical Cancer Behavioral Risk Clustering",
     section: "research",
+    tags: ["research", "ai-data-science"],
     organization: "Universitas Ciputra Surabaya",
     period: "Oct 2024 – Nov 2024",
     role: "Data Scientist",
@@ -603,6 +705,7 @@ export const PROJECTS: Project[] = [
     slug: "uc-entrepreneurial-test",
     title: "UC Entrepreneurial Test Website",
     section: "web-games",
+    tags: ["software-dev"],
     organization: "Universitas Ciputra Surabaya (Prof. Jimmy Ellya Kurniawan)",
     period: "Sep 2024 – Jan 2025",
     role: "Backend Developer",
@@ -627,6 +730,7 @@ export const PROJECTS: Project[] = [
     slug: "skillhub",
     title: "SkillHub — Course Management App",
     section: "web-games",
+    tags: ["software-dev"],
     organization: "Universitas Ciputra Surabaya",
     period: "Nov 2025",
     role: "Python Developer",
@@ -651,6 +755,7 @@ export const PROJECTS: Project[] = [
     slug: "nusantara-kafe",
     title: "Nusantara Kafe — 2D Restaurant Game",
     section: "web-games",
+    tags: ["game-dev", "software-dev"],
     organization: "TSA GameFest",
     period: "Jul 2024 – Aug 2024",
     role: "Programmer & Game Designer",
@@ -675,6 +780,7 @@ export const PROJECTS: Project[] = [
     slug: "flover",
     title: "Flover (Food Lover) — Android App",
     section: "web-games",
+    tags: ["software-dev"],
     organization: "Universitas Ciputra Surabaya",
     period: "Nov 2023 – Jan 2024",
     role: "Android & Backend Developer",
@@ -699,6 +805,7 @@ export const PROJECTS: Project[] = [
     slug: "restaurant-management",
     title: "Restaurant Management Website",
     section: "web-games",
+    tags: ["software-dev"],
     organization: "Universitas Ciputra Surabaya",
     period: "Nov 2023 – Jan 2024",
     role: "Full-Stack Web Developer",
