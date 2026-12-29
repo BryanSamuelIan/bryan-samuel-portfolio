@@ -216,7 +216,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       "Core ML",
       "YOLO",
       "Transformers",
-      "BiLSTM / Bi-GRU",
       "Scikit-Learn",
       "Pandas & NumPy",
       "OCR / VLM",
