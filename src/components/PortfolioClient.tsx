@@ -8,6 +8,7 @@ import ContactFooter from "@/components/ContactFooter";
 import ExperienceAndStack from "@/components/ExperienceAndStack";
 import HeroSection from "@/components/HeroSection";
 import Navbar from "@/components/Navbar";
+import OrganizationsSection from "@/components/OrganizationsSection";
 import ProjectModal from "@/components/ProjectModal";
 import ProjectsShowcase from "@/components/ProjectsShowcase";
 import ScrollProgressBar from "@/components/ScrollProgressBar";
@@ -74,6 +75,7 @@ export default function PortfolioClient({
         />
         <CertificationsSection />
         <VolunteeringSection imagesMap={volunteeringImagesMap} />
+        <OrganizationsSection />
       </main>
 
       <ContactFooter />

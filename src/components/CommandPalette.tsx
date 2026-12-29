@@ -91,6 +91,14 @@ export default function CommandPalette({
         action: () => onJumpSection("volunteering"),
       },
       {
+        id: "nav-organizations",
+        emoji: "🏛️",
+        title: "Organizations & Leadership",
+        subtitle: "18 roles across 12 UC Surabaya organizations",
+        category: "NAVIGATION",
+        action: () => onJumpSection("organizations"),
+      },
+      {
         id: "nav-contact",
         emoji: "✉️",
         title: "Contact",

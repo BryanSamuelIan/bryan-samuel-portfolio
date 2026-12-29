@@ -45,6 +45,17 @@ export interface VolunteerItem {
   highlights: string[];
 }
 
+export interface OrganizationItem {
+  id: string;
+  name: string;
+  role: string;
+  period: string;
+  category: string;
+  emoji: string;
+  summary: string;
+  featured?: boolean;
+}
+
 export const PROFILE = {
   monogram: "bryan.py",
   fullName: "Bryan Samuel",
@@ -332,5 +343,134 @@ export const VOLUNTEERING: VolunteerItem[] = [
       "Supported \"Pelatihan Gerakan PANDAI Computational Thinking untuk Guru-Guru SMA/SMK MGMP Informatika se-Jawa Timur\".",
       "Assisted educators across East Java in adopting computational thinking practices for classroom teaching.",
     ],
+  },
+];
+
+export const ORGANIZATIONS: OrganizationItem[] = [
+  {
+    id: "imt-su",
+    name: "Informatics Student Union (IMT SU)",
+    role: "Internal Department Coordinator (2024–2025) · Member (2023–2024)",
+    period: "May 2023 – 2025",
+    category: "Student Union",
+    emoji: "🏛️",
+    summary:
+      "Mentored department members to plan, coordinate, and execute major-wide Informatics student events at Universitas Ciputra Surabaya.",
+    featured: true,
+  },
+  {
+    id: "study-excursion-sg",
+    name: "Informatics UC Study Excursion 2025 (Singapore)",
+    role: "Vice President & Secretary",
+    period: "Jul 2024 – Jan 2025",
+    category: "International",
+    emoji: "🇸🇬",
+    summary:
+      "Co-led the international study excursion, managed legal documents & visit proposals, and secured official institutional visits to IBM Singapore and National Dental Centre/Institute of Singapore.",
+    featured: true,
+  },
+  {
+    id: "hackfest-uiux-2025",
+    name: "International UI/UX Competition Hackfest 2025",
+    role: "Event & LO Division Coordinator",
+    period: "Feb 2025 – 2025",
+    category: "Competition",
+    emoji: "🎨",
+    summary:
+      "Reviewed and coordinated division plans to deliver the international UI/UX competition smoothly.",
+    featured: true,
+  },
+  {
+    id: "hackfest-ssg",
+    name: "Hackfest X Social Startup Game",
+    role: "Competition Division Coordinator",
+    period: "Nov 2023 – Apr 2024",
+    category: "Hackathon",
+    emoji: "🚀",
+    summary:
+      "Led competition rules, enforcement, and registration website development for a sustainability-themed national student hackathon.",
+    featured: true,
+  },
+  {
+    id: "imt-prodiday",
+    name: "IMT Prodiday (2023 & 2024)",
+    role: "Person in Charge (2024) · Executive Chairman / Ketua Pelaksana (2023)",
+    period: "2023 – 2024",
+    category: "Leadership",
+    emoji: "🎯",
+    summary:
+      "Led flagship Informatics department events from executive planning through on-site execution across two consecutive years.",
+    featured: true,
+  },
+  {
+    id: "nplc",
+    name: "National Programming & Logic Competition (10th–12th NPLC)",
+    role: "Logic & Rallygames Coordinator (11th) · Committee Member (10th & 12th)",
+    period: "Sep 2022 – Jan 2025",
+    category: "Competition",
+    emoji: "🧩",
+    summary:
+      "Designed logic puzzles, rallygames, and competition storylines for national high school participants across 3 editions.",
+    featured: true,
+  },
+  {
+    id: "technocamp",
+    name: "Technocamp (2023 & 2024)",
+    role: "Person in Charge (2024) · Event Division Member (2023)",
+    period: "2023 – 2024",
+    category: "Campus Event",
+    emoji: "⛺",
+    summary:
+      "Oversaw program execution and event operations for the annual Informatics orientation camp.",
+  },
+  {
+    id: "academic-odyssey",
+    name: "Academic Odyssey 2024",
+    role: "Person in Charge",
+    period: "Jul 2024 – Nov 2024",
+    category: "Academic",
+    emoji: "📚",
+    summary:
+      "Led planning and cross-division coordination for the student academic enrichment program.",
+  },
+  {
+    id: "leadership-101",
+    name: "Leadership 101 (LDK)",
+    role: "Mentor",
+    period: "Sep 2024 – Dec 2024",
+    category: "Mentorship",
+    emoji: "🧭",
+    summary:
+      "Mentored freshmen representing the Informatics Student Union through leadership training.",
+  },
+  {
+    id: "sift-deans-cup",
+    name: "SIFT Dean's Cup 2023",
+    role: "Event Division Coordinator",
+    period: "Sep 2023 – Dec 2023",
+    category: "Campus Event",
+    emoji: "🏆",
+    summary:
+      "Coordinated scheduling, rundown, and on-site operations for the School of Information Technology tournament.",
+  },
+  {
+    id: "hackfest-hackathon-2025",
+    name: "Hackfest Hackathon 2025",
+    role: "Food & Health Committee",
+    period: "Nov 2024 – 2025",
+    category: "Hackathon",
+    emoji: "🍱",
+    summary:
+      "Managed logistics, meals, and participant well-being throughout the hackathon.",
+  },
+  {
+    id: "uc-day-18",
+    name: "18th UC Day",
+    role: "FOH / OBS & Esports Broadcast Operator",
+    period: "Sep 2023",
+    category: "Broadcast",
+    emoji: "🎥",
+    summary:
+      "Operated front-of-house logistics, OBS scenes, and live esports broadcast workflows.",
   },
 ];
