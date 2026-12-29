@@ -214,7 +214,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       "TensorFlow",
       "Hugging Face",
       "Core ML",
-      "YOLO11s",
+      "YOLO",
       "Transformers",
       "BiLSTM / Bi-GRU",
       "Scikit-Learn",
