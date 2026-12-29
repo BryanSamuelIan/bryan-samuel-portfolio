@@ -197,7 +197,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       "LangChain",
       "Agentic Workflows",
       "RAG Pipelines",
-      "On-Prem Qwen LLM",
+      "On-Premise LLM",
       "llama.cpp (Metal / GGUF)",
       "FoundationModels & PCC",
       "ChromaDB",
