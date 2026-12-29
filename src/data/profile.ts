@@ -256,6 +256,12 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       "n8n / Scrapy / Selenium",
     ],
   },
+  {
+    emoji: "📋",
+    title: "Project Management",
+    subtitle: "Agile sprint planning, roadmaps & cross-functional collaboration",
+    skills: ["Jira", "GitHub Projects", "Miro", "Trello", "Agile / Kanban"],
+  },
 ];
 
 export const CERTIFICATIONS: CertificationItem[] = [

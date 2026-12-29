@@ -122,7 +122,12 @@ export default function ExperienceAndStack() {
               whileInView={{ opacity: 1, y: 0 }}
               viewport={{ once: true, amount: 0.15 }}
               transition={{ duration: 0.45, delay: idx * 0.05 }}
-              className="glass-card rounded-[24px] p-6 sm:p-7"
+              className={`glass-card rounded-[24px] p-6 sm:p-7 ${
+                SKILL_CATEGORIES.length % 2 === 1 &&
+                idx === SKILL_CATEGORIES.length - 1
+                  ? "md:col-span-2"
+                  : ""
+              }`}
             >
               <div className="flex items-center gap-3">
                 <span className="flex h-10 w-10 items-center justify-center rounded-xl border border-white/10 bg-white/[0.05] text-xl">
