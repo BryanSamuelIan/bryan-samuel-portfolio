@@ -5,7 +5,6 @@ import {
   ArrowUpRight,
   BookOpen,
   ExternalLink,
-  FolderOpen,
   Github,
   Lightbulb,
   Lock,
@@ -344,18 +343,12 @@ export default function ProjectModal({
               </div>
 
               {/* Preview Gallery */}
-              <div className="rounded-2xl border border-white/[0.08] bg-white/[0.025] p-5">
-                <div className="flex flex-wrap items-center justify-between gap-2">
+              {images.length > 0 && (
+                <div className="rounded-2xl border border-white/[0.08] bg-white/[0.025] p-5">
                   <h3 className="text-[0.74rem] font-bold uppercase tracking-[0.14em] text-[#64d2ff]">
                     Preview Gallery ({images.length})
                   </h3>
-                  <span className="inline-flex items-center gap-1.5 text-[0.74rem] text-[#86868b]">
-                    <FolderOpen className="h-3.5 w-3.5" />
-                    public/images/projects/{project.slug}/
-                  </span>
-                </div>
 
-                {images.length > 0 ? (
                   <div className="mt-4 space-y-3">
                     {zoomedImg && (
                       <div className="overflow-hidden rounded-xl border border-white/15 bg-black">
@@ -392,17 +385,8 @@ export default function ProjectModal({
                       ))}
                     </div>
                   </div>
-                ) : (
-                  <p className="mt-3 rounded-xl border border-dashed border-white/12 bg-white/[0.02] p-4 text-[0.85rem] text-[#86868b]">
-                    No images yet in this project&apos;s folder. Drop any screenshot or
-                    cover image into{" "}
-                    <code className="text-[#64d2ff]">
-                      public/images/projects/{project.slug}/
-                    </code>{" "}
-                    and it will appear here automatically!
-                  </p>
-                )}
-              </div>
+                </div>
+              )}
             </div>
           </div>
         </div>

@@ -1,6 +1,6 @@
 "use client";
 
-import { useMemo, useState } from "react";
+import { useMemo } from "react";
 import { motion } from "framer-motion";
 import {
   ArrowUpRight,
@@ -230,8 +230,6 @@ export default function ProjectsShowcase({
   onFilterChange,
   onSelectProject,
 }: ProjectsShowcaseProps) {
-  const [showHelper, setShowHelper] = useState(false);
-
   const counts = useMemo(() => {
     const c: Record<string, number> = { all: PROJECTS.length };
     for (const tag of PROJECT_TAGS) {
@@ -252,68 +250,22 @@ export default function ProjectsShowcase({
       id="projects"
       className="mx-auto max-w-[1280px] scroll-mt-24 px-6 py-20 sm:px-10 lg:px-14"
     >
-      <div className="flex flex-col gap-5 lg:flex-row lg:items-end lg:justify-between">
-        <div>
-          <span className="inline-flex items-center rounded-full border border-[#2997ff]/25 bg-[#2997ff]/10 px-3.5 py-1 text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[#64d2ff]">
-            Featured Work
-          </span>
-          <h2 className="mt-3 text-[2rem] font-bold tracking-[-0.025em] text-[#f5f5f7] sm:text-[2.45rem]">
-            Projects by <span className="text-gradient">Domain</span>
-          </h2>
-          <p className="mt-2 max-w-[680px] text-[0.98rem] text-[#a1a1a6]">
-            Each project is linked to multiple domain tags across iOS Dev, Game
-            Dev, Web, AI &amp; Data Science, Apple Developer Academy,
-            BCA (NDA-censored), and Research — click any tag or project to
-            explore architecture,{" "}
-            <span className="text-[#f5f5f7]">What I Learned</span>, and{" "}
-            <span className="text-[#f5f5f7]">What&apos;s Next</span>.
-          </p>
-        </div>
-
-        <button
-          type="button"
-          onClick={() => setShowHelper((prev) => !prev)}
-          className="btn-glass self-start rounded-full px-4 py-2 text-[0.8rem] font-medium text-[#d1d1d6] lg:self-auto"
-        >
-          {showHelper ? "Hide customization tips" : "How to add images & notes"}
-        </button>
+      <div>
+        <span className="inline-flex items-center rounded-full border border-[#2997ff]/25 bg-[#2997ff]/10 px-3.5 py-1 text-[0.72rem] font-semibold uppercase tracking-[0.14em] text-[#64d2ff]">
+          Featured Work
+        </span>
+        <h2 className="mt-3 text-[2rem] font-bold tracking-[-0.025em] text-[#f5f5f7] sm:text-[2.45rem]">
+          Projects by <span className="text-gradient">Domain</span>
+        </h2>
+        <p className="mt-2 max-w-[680px] text-[0.98rem] text-[#a1a1a6]">
+          Each project is linked to multiple domain tags across iOS Dev, Game
+          Dev, Web, AI &amp; Data Science, Apple Developer Academy,
+          BCA (NDA-censored), and Research — click any tag or project to
+          explore architecture,{" "}
+          <span className="text-[#f5f5f7]">What I Learned</span>, and{" "}
+          <span className="text-[#f5f5f7]">What&apos;s Next</span>.
+        </p>
       </div>
-
-      {showHelper && (
-        <div className="mt-5 rounded-2xl border border-[#2997ff]/25 bg-[#2997ff]/[0.06] p-5 text-[0.88rem] leading-relaxed text-[#d1d1d6]">
-          <p className="font-semibold text-[#f5f5f7]">
-            Quick Owner Guide (No UI rebuild needed):
-          </p>
-          <ul className="mt-2 list-disc space-y-1 pl-5 text-[#a1a1a6]">
-            <li>
-              <strong className="text-[#f5f5f7]">Drop images:</strong> Place
-              screenshots inside{" "}
-              <code className="rounded bg-white/10 px-1.5 py-0.5 text-[0.82rem] text-[#64d2ff]">
-                public/images/projects/&lt;slug&gt;/
-              </code>{" "}
-              (name the primary image{" "}
-              <code className="rounded bg-white/10 px-1.5 py-0.5 text-[0.82rem] text-[#64d2ff]">
-                cover.png
-              </code>
-              ) or your portrait inside{" "}
-              <code className="rounded bg-white/10 px-1.5 py-0.5 text-[0.82rem] text-[#64d2ff]">
-                public/images/profile/
-              </code>
-              .
-            </li>
-            <li>
-              <strong className="text-[#f5f5f7]">
-                Edit What I Learned &amp; What&apos;s Next:
-              </strong>{" "}
-              Update{" "}
-              <code className="rounded bg-white/10 px-1.5 py-0.5 text-[0.82rem] text-[#64d2ff]">
-                src/data/project-reflections.ts
-              </code>{" "}
-              and push to GitHub — Vercel auto-redeploys.
-            </li>
-          </ul>
-        </div>
-      )}
 
       {/* Multi-Tag Segmented Pill Filter Bar */}
       <div
