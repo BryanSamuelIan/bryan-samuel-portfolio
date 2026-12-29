@@ -82,7 +82,6 @@ export const PROFILE = {
     { label: "Focus", value: "Agentic AI · NLP · CV · iOS" },
     { label: "Based in", value: "Surabaya, Indonesia" },
     { label: "Languages", value: "English · Indonesian" },
-    { label: "Speaking", value: "200+ Student Tech Talks" },
   ],
   education: [
     {
@@ -92,8 +91,7 @@ export const PROFILE = {
     },
     {
       institution: "Universitas Ciputra Surabaya",
-      program:
-        "Bachelor of Informatics, Specialization in Artificial Intelligence — 3.94/4.00 GPA (1st of 63 students)",
+      program: "B.Sc. in Informatics — Graduated with 3.94 GPA (Highest GPA, 2024–2026)",
       period: "Sep 2022 – Jul 2026",
     },
   ],
@@ -102,18 +100,18 @@ export const PROFILE = {
       emoji: "🥇",
       title: "3× Best Academic Performance (2024, 2025, 2026)",
       detail:
-        "Highest GPA in cohort (3.94/4.00, ranking 1st among 63 students) · Full Score Award (3rd Sem)",
+        "Highest GPA in Informatics 2022 cohort (3.94 GPA) · School of Information Technology, UC Surabaya",
+    },
+    {
+      emoji: "⭐",
+      title: "Full Score Achievement — Red Carpet Night 2024",
+      detail:
+        "Highest Term GPA in 3rd semester · School of Information Technology, UC Surabaya",
     },
     {
       emoji: "🏆",
-      title: "1st Place — Rector Cup 2025 Trivia Quiz",
-      detail:
-        "Competed against 14 academic departments · Also 3rd Winner, SIFT Dean's Cup 2024",
-    },
-    {
-      emoji: "🌟",
-      title: "3× Competition Finalist",
-      detail: "Lo Kreatif International 2024 · TSA GameFest 2024 · JCI Hackathon 2023",
+      title: "1st Winner — UC Rektor Cup 2025 & 3rd Winner — SIFT Dean's Cup 2024",
+      detail: "Team IMT Quiz Competition (Cerdas Cermat)",
     },
   ],
 };
@@ -127,10 +125,10 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: "Surabaya, On-site",
     badgeEmoji: "🍎",
     highlights: [
-      "Delivered 5 native iOS applications using Swift and SwiftUI through Challenge-Based Learning (4 team projects, 1 individual project), shipping to the App Store and TestFlight.",
+      "Engineered 5 flagship native Apple apps across Challenge-Based Learning sprints, shipping to the App Store and TestFlight with agile Jira workflows.",
       "Served as Project Manager & Tech Lead for Lume Style, architecting a hybrid pipeline combining Metal-accelerated on-device Qwen 3.5 4B (llama.cpp) and Apple FoundationModels / Private Cloud Compute.",
-      "Trained and fine-tuned a YOLOv11 model (PyTorch) achieving 0.89 mAP@50 and 0.80 mAP@50–95, integrated into DogLens via Core ML for on-device multi-dog breed detection with IoU tracklet stitching.",
-      "Integrated CloudKit into 2+ iOS apps for cross-device persistence and sync, and led Naendi to the App Store with MapKit discovery, VoiceOver accessibility, and EN/ID localization.",
+      "Architected DogLens solo (iOS & macOS): trained a custom YOLO11s Core ML detector across 52 breeds (0.8892 mAP@50) with IoU tracklet stitching & CloudKit sync.",
+      "Led Naendi to the App Store with MapKit discovery, custom SwiftUI layouts, VoiceOver accessibility, and EN/ID localization.",
     ],
   },
   {
@@ -141,10 +139,10 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: "Central Jakarta, On-site",
     badgeEmoji: "🏦",
     highlights: [
-      "Built 5+ Generative AI applications (Python, LangGraph) spanning chatbots, RAG pipelines, LLM fine-tuning experiments, and agentic workflows.",
-      "Integrated AI agent workflows into 4+ Streamlit web apps and developed 3+ REST APIs with Flask & FastAPI.",
-      "Built 2 ETL pipelines (Python, Selenium → PostgreSQL), performed 3+ PoC technical research projects, conducted 7+ QA/testing cycles, and containerized 7+ apps with Docker.",
+      "Contributed to the Generative AI Team under Group Strategic Information Technology (DTM-C Division) across both Development and Exploration R&D tracks.",
+      "Delivered 3 confidential internal enterprise AI solutions using On-Premise Qwen LLMs, LangGraph, LangChain, Flask, Streamlit, PostgreSQL, and Docker with PII masking and audit-safe logging.",
       "Presented and live-demoed the Agentic Server & Network Log Diagnostics Assistant directly to BCA's Networking Team.",
+      "Benchmarked Google Gemini TTS (integrated into internal LLM gateway), BytePlus HiAgent low-code workflows, and scalable dynamic news scraping pipelines (n8n, Scrapy, Selenium).",
     ],
   },
   {
@@ -155,8 +153,7 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: "Surabaya, On-site · 7 Roles",
     badgeEmoji: "🎓",
     highlights: [
-      "Facilitated 6+ courses (incl. Statistics & Probability, Big Data Analysis, Discrete Math) — mentored 300+ students and graded 4,500+ assessments with personalized feedback.",
-      "Served as Data Analyst Intern cleaning 650+ alumni records across 25+ columns, building 10+ Excel dashboards, and analyzing 2 institutional studies (tracer study & satisfaction survey).",
+      "Mentored Informatics students across 5 core courses while serving 2 terms as Data Analyst Intern in the Career & Alumni Development (CAD) Department.",
     ],
     subRoles: [
       {
@@ -213,13 +210,13 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: [
       "PyTorch",
       "TensorFlow",
-      "Hugging Face",
       "Core ML",
       "YOLO11s",
       "Transformers",
       "BiLSTM / Bi-GRU",
+      "Hidden Markov Models",
       "Scikit-Learn",
-      "Pandas & NumPy",
+      "Albumentations",
       "OCR / VLM",
     ],
   },
@@ -247,7 +244,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
     skills: [
       "Python",
       "Flask",
-      "FastAPI",
       "Streamlit",
       "Docker",
       "PostgreSQL",
@@ -255,6 +251,7 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       "Laravel / PHP",
       "Next.js / TypeScript",
       "n8n / Scrapy / Selenium",
+      "Git LFS & Jira Kanban",
     ],
   },
 ];
@@ -268,7 +265,7 @@ export const CERTIFICATIONS: CertificationItem[] = [
     issuer: "Indonesian Journal of Computing and Cybernetics Systems (IJCCS)",
     date: "Oct 2025",
     description:
-      "Samuel, B., & Saputri, T. R. D. (2025). IJCCS Vol. 19(4) — peer-reviewed comparative research evaluating Transformer architectures on YouTube clickbait detection.",
+      "Peer-reviewed comparative research evaluating Transformer architectures on YouTube clickbait detection.",
     linkLabel: "Read Published Paper ↗",
     linkUrl: "https://journal.ugm.ac.id/ijccs/article/view/111977",
   },
@@ -308,10 +305,12 @@ export const VOLUNTEERING: VolunteerItem[] = [
     impact: "200+ Informatics Students",
     emoji: "🎤",
     summary:
-      "Delivered the technical sharing session \"How to Succeed as an IT Professional in the AI Era\" to 200+ Informatics students at UC Surabaya, incorporating BCA internship insights and practical AI architecture trade-offs.",
+      "Delivered the talk \"How to Succeed as an IT Professional in the AI Era\", sharing BCA internship insights and practical frameworks for choosing production AI architectures.",
     highlights: [
-      "Presented 2 AI paradigms: traditional Generative AI vs. agentic AI with tool integration and multi-step workflows.",
-      "Compared 5 AI deployment considerations across on-premises vs. cloud and local-device vs. local-server vs. hosted-server architectures (privacy, latency, scalability, compute, business requirements).",
+      "Agentic AI vs. traditional generative AI — when tool-using agents outperform conventional Q&A systems.",
+      "On-premises vs. cloud deployment — balancing data privacy, security, scalability, maintenance, and cost.",
+      "Local device vs. local server vs. hosted server — selecting environments by latency, compute, and operations.",
+      "Business-driven AI adoption — aligning architecture choices with real business needs over hype.",
     ],
   },
   {
@@ -323,10 +322,10 @@ export const VOLUNTEERING: VolunteerItem[] = [
     impact: "30+ High School Students",
     emoji: "🤖",
     summary:
-      "Interactive technical workshop introducing 30+ high school students at SMAK Frateran Surabaya to AI model training and building their first AI-powered app using Google Teachable Machine.",
+      "Volunteer speaker introducing high school students to Machine Learning fundamentals and guiding them hands-on to build their first AI-powered models.",
     highlights: [
-      "Covered 3 core topics: Machine Learning fundamentals, AI model experimentation, and practical application development.",
-      "Facilitated hands-on learning guiding students from real-world AI concepts to working Teachable Machine models.",
+      "Explored Machine Learning basics and real-world AI applications in an accessible, engaging session.",
+      "Conducted a hands-on workshop guiding students to train and test their first AI apps with Teachable Machine.",
     ],
   },
   {
@@ -349,13 +348,13 @@ export const VOLUNTEERING: VolunteerItem[] = [
 export const ORGANIZATIONS: OrganizationItem[] = [
   {
     id: "imt-su",
-    name: "Student Union of Informatics (HIMA · IMT SU)",
-    role: "Coordinator of Internal Division (Jul 2024 – Jul 2025) · Staff (Jul 2023 – Jul 2024)",
-    period: "Jul 2023 – Jul 2025",
+    name: "Informatics Student Union (IMT SU)",
+    role: "Internal Department Coordinator (2024–2025) · Member (2023–2024)",
+    period: "May 2023 – 2025",
     category: "Student Union",
     emoji: "🏛️",
     summary:
-      "Coordinated 6 divisions & 30 members, resolving issues across 8+ events and supervising 5 events as Coordinator; previously executed 6 events (up to 80 committee members & 200 participants) as Project Leader (1×), Coordinator (3×), and Team Member (2×).",
+      "Mentored department members to plan, coordinate, and execute major-wide Informatics student events at Universitas Ciputra Surabaya.",
     featured: true,
   },
   {
