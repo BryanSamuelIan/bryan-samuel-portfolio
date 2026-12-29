@@ -80,12 +80,12 @@ export default function CommandPalette({
         action: () => onJumpSection("projects", "ai-data-science"),
       },
       {
-        id: "nav-software",
-        emoji: "💻",
-        title: "Software Dev Projects",
-        subtitle: "Filter full-stack, API & app builds",
+        id: "nav-web",
+        emoji: "🌐",
+        title: "Web Projects",
+        subtitle: "Filter full-stack websites, APIs & Streamlit apps",
         category: "NAVIGATION",
-        action: () => onJumpSection("projects", "software-dev"),
+        action: () => onJumpSection("projects", "web"),
       },
       {
         id: "nav-game",
