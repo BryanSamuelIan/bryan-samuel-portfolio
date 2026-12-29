@@ -253,7 +253,9 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       "MySQL",
       "Laravel / PHP",
       "Next.js / TypeScript",
-      "n8n / Scrapy / Selenium",
+      "n8n",
+      "Scrapy",
+      "Selenium",
     ],
   },
   {
