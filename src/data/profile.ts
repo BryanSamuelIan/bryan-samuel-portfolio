@@ -40,7 +40,7 @@ export const PROFILE = {
   headline: "AI Engineer · Agentic Workflows · NLP & iOS Developer",
   statusLabel: "Open to Work · AI & Software Engineering",
   heroSummary:
-    "AI Engineer and Apple Developer Academy alumnus building agentic LLM workflows, on-device computer vision systems, and native Apple apps. Previously an AI Engineer Intern at PT Bank Central Asia Tbk and 3× consecutive highest-GPA Informatics student at Universitas Ciputra Surabaya.",
+    "AI Engineer and Apple Developer Academy alumnus building agentic LLM workflows, on-device computer vision systems, and native Apple apps. Previously an AI Engineer Intern at PT Bank Central Asia Tbk and Informatics graduate from Universitas Ciputra Surabaya (3.94 GPA, highest GPA in cohort).",
   location: "Surabaya, East Java, Indonesia",
   workModes: "On-site · Hybrid · Remote",
   email: "bryansamuelangka@gmail.com",
@@ -52,7 +52,7 @@ export const PROFILE = {
     "I'm an AI Engineer with a deep passion for turning data and intelligent models into practical, reliable applications. My work spans Agentic AI workflows, Natural Language Processing, Computer Vision, and full-stack/on-device engineering — bridging research benchmarks with production-ready software.\n\nWhether deploying privacy-first on-premise LLMs inside a banking enterprise or squeezing a 4B multimodal model onto an iPhone with Metal acceleration, I care deeply about architecture quality, measurable outcomes, and mentoring the teams around me.",
   stats: [
     { value: "20+", label: "Projects Built" },
-    { value: "3×", label: "Highest Cohort GPA" },
+    { value: "3.94 GPA", label: "Highest GPA" },
     { value: "Apple & BCA", label: "Engineering Internships" },
   ],
   profileDetails: [
@@ -69,7 +69,7 @@ export const PROFILE = {
     },
     {
       institution: "Universitas Ciputra Surabaya",
-      program: "B.Sc. in Informatics — 3× Highest GPA (2024–2026)",
+      program: "B.Sc. in Informatics — Graduated with 3.94 GPA (Highest GPA, 2024–2026)",
       period: "Sep 2022 – Jul 2026",
     },
   ],
