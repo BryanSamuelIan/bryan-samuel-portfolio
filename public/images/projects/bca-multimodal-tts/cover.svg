@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Multimodal TTS Gateway Integration Architecture">
+  <defs>
+    <radialGradient id="bgGlow4" cx="60%" cy="25%" r="65%">
+      <stop offset="0%" stop-color="#64d2ff" stop-opacity="0.15"/>
+      <stop offset="65%" stop-color="#0d0d12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card4" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151720"/>
+      <stop offset="100%" stop-color="#0c0d13"/>
+    </linearGradient>
+    <marker id="arr4" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64d2ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#07070b"/>
+  <rect width="1200" height="675" fill="url(#bgGlow4)"/>
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <path d="M0 112.5H1200M0 225H1200M0 337.5H1200M0 450H1200M0 562.5H1200"/>
+    <path d="M150 0V675M300 0V675M450 0V675M600 0V675M750 0V675M900 0V675M1050 0V675"/>
+  </g>
+
+  <rect x="64" y="48" width="290" height="32" rx="16" fill="#ff9f0a" fill-opacity="0.12" stroke="#ff9f0a" stroke-opacity="0.35"/>
+  <text x="209" y="69" font-family="Outfit, sans-serif" font-size="12" font-weight="600" fill="#ffb340" text-anchor="middle" letter-spacing="1.2">CONFIDENTIAL ENTERPRISE ARCHITECTURE</text>
+  <text x="64" y="122" font-family="Outfit, sans-serif" font-size="30" font-weight="700" fill="#f5f5f7">Multimodal TTS &amp; Internal LLM Gateway</text>
+  <text x="64" y="152" font-family="Outfit, sans-serif" font-size="15" fill="#a1a1a6">Evaluation &amp; Flask API Integration of Google Gemini Text-to-Speech into Enterprise Gateway</text>
+
+  <!-- Client -->
+  <g transform="translate(72, 235)">
+    <rect width="215" height="190" rx="20" fill="url(#card4)" stroke="#ffffff" stroke-opacity="0.14"/>
+    <text x="107" y="64" font-family="sans-serif" font-size="34" text-anchor="middle">📱</text>
+    <text x="107" y="106" font-family="Outfit, sans-serif" font-size="16" font-weight="700" fill="#f5f5f7" text-anchor="middle">Internal Clients</text>
+    <text x="107" y="132" font-family="Outfit, sans-serif" font-size="13" fill="#a1a1a6" text-anchor="middle">Text Prompts &amp;</text>
+    <text x="107" y="152" font-family="Outfit, sans-serif" font-size="13" fill="#a1a1a6" text-anchor="middle">Voice Config Params</text>
+  </g>
+  <line x1="287" y1="330" x2="345" y2="330" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#arr4)"/>
+
+  <!-- Gateway -->
+  <g transform="translate(355, 210)">
+    <rect width="265" height="240" rx="22" fill="url(#card4)" stroke="#2997ff" stroke-opacity="0.55" stroke-width="1.6"/>
+    <text x="132" y="54" font-family="Outfit, sans-serif" font-size="12" font-weight="700" fill="#2997ff" text-anchor="middle" letter-spacing="1.2">INTERNAL API GATEWAY</text>
+    <text x="132" y="88" font-family="Outfit, sans-serif" font-size="19" font-weight="700" fill="#f5f5f7" text-anchor="middle">Flask Multimodal</text>
+    <text x="132" y="112" font-family="Outfit, sans-serif" font-size="19" font-weight="700" fill="#f5f5f7" text-anchor="middle">Routing Layer</text>
+    <line x1="28" y1="132" x2="237" y2="132" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="28" y="160" font-family="Outfit, sans-serif" font-size="13" fill="#a1a1a6">• Unified Auth &amp; Schema</text>
+    <text x="28" y="184" font-family="Outfit, sans-serif" font-size="13" fill="#a1a1a6">• Voice / Style Adapters</text>
+    <text x="28" y="208" font-family="Outfit, sans-serif" font-size="13" fill="#a1a1a6">• Dockerized Deployment</text>
+  </g>
+  <line x1="620" y1="330" x2="678" y2="330" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#arr4)"/>
+
+  <!-- Gemini TTS -->
+  <g transform="translate(688, 210)">
+    <rect width="235" height="240" rx="22" fill="url(#card4)" stroke="#64d2ff" stroke-opacity="0.5"/>
+    <text x="117" y="64" font-family="sans-serif" font-size="34" text-anchor="middle">🎙️</text>
+    <text x="117" y="106" font-family="Outfit, sans-serif" font-size="17" font-weight="700" fill="#64d2ff" text-anchor="middle">Gemini TTS API</text>
+    <text x="117" y="138" font-family="Outfit, sans-serif" font-size="13" fill="#a1a1a6" text-anchor="middle">Expressive Speech</text>
+    <text x="117" y="160" font-family="Outfit, sans-serif" font-size="13" fill="#a1a1a6" text-anchor="middle">Single / Multi-Speaker</text>
+    <text x="117" y="182" font-family="Outfit, sans-serif" font-size="13" fill="#a1a1a6" text-anchor="middle">Latency &amp; Cost Review</text>
+    <text x="117" y="204" font-family="Outfit, sans-serif" font-size="13" fill="#30d158" text-anchor="middle">Alt. Provider Matrix</text>
+  </g>
+  <line x1="923" y1="330" x2="972" y2="330" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#arr4)"/>
+
+  <!-- Audio waveform output -->
+  <g transform="translate(982, 235)">
+    <rect width="150" height="190" rx="20" fill="url(#card4)" stroke="#30d158" stroke-opacity="0.45"/>
+    <g fill="#64d2ff">
+      <rect x="28" y="88" width="8" height="24" rx="4" opacity="0.6"/>
+      <rect x="44" y="68" width="8" height="64" rx="4" opacity="0.85"/>
+      <rect x="60" y="48" width="8" height="104" rx="4"/>
+      <rect x="76" y="62" width="8" height="76" rx="4" opacity="0.9"/>
+      <rect x="92" y="76" width="8" height="48" rx="4" opacity="0.75"/>
+      <rect x="108" y="84" width="8" height="32" rx="4" opacity="0.6"/>
+    </g>
+    <text x="75" y="168" font-family="Outfit, sans-serif" font-size="13" font-weight="600" fill="#f5f5f7" text-anchor="middle">Audio Output</text>
+  </g>
+
+  <g transform="translate(220, 510)">
+    <rect width="760" height="54" rx="27" fill="#101219" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="380" y="32" font-family="Outfit, sans-serif" font-size="13.5" fill="#d1d1d6" text-anchor="middle">Python  ·  Flask  ·  Google Gemini TTS API  ·  Docker  ·  Capability &amp; Limitation Benchmarking</text>
+  </g>
+  <text x="600" y="620" font-family="Outfit, sans-serif" font-size="12" fill="#86868b" text-anchor="middle">Gateway name censored &amp; implementation code confidential under NDA · PT Bank Central Asia Tbk</text>
+</svg>

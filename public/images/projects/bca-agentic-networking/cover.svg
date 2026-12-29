@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Agentic Server and Network Log Diagnostics LangGraph Diagram">
+  <defs>
+    <radialGradient id="bgGlow2" cx="55%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#64d2ff" stop-opacity="0.14"/>
+      <stop offset="65%" stop-color="#0d0d12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="card2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151720"/>
+      <stop offset="100%" stop-color="#0c0d13"/>
+    </linearGradient>
+    <marker id="arrBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2997ff"/>
+    </marker>
+    <marker id="arrCyan" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#64d2ff"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#07070b"/>
+  <rect width="1200" height="675" fill="url(#bgGlow2)"/>
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <path d="M0 112.5H1200M0 225H1200M0 337.5H1200M0 450H1200M0 562.5H1200"/>
+    <path d="M150 0V675M300 0V675M450 0V675M600 0V675M750 0V675M900 0V675M1050 0V675"/>
+  </g>
+
+  <rect x="64" y="48" width="290" height="32" rx="16" fill="#ff9f0a" fill-opacity="0.12" stroke="#ff9f0a" stroke-opacity="0.35"/>
+  <text x="209" y="69" font-family="Outfit, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#ffb340" text-anchor="middle" letter-spacing="1.2">CONFIDENTIAL ENTERPRISE ARCHITECTURE</text>
+  <text x="64" y="122" font-family="Outfit, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#f5f5f7">Agentic Network &amp; Server Log Diagnostics</text>
+  <text x="64" y="152" font-family="Outfit, -apple-system, sans-serif" font-size="15" fill="#a1a1a6">LangGraph Cyclic Tool-Calling Agent · On-Premise Qwen LLM · Live Execution Trace</text>
+
+  <!-- __start__ -->
+  <g transform="translate(88, 302)">
+    <rect width="142" height="56" rx="28" fill="#182334" stroke="#2997ff" stroke-opacity="0.6"/>
+    <text x="71" y="34" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="600" fill="#64d2ff" text-anchor="middle">__start__</text>
+  </g>
+  <line x1="230" y1="330" x2="322" y2="330" stroke="#2997ff" stroke-width="2.5" marker-end="url(#arrBlue)"/>
+
+  <!-- Agent Node -->
+  <g transform="translate(332, 215)">
+    <rect width="265" height="230" rx="24" fill="url(#card2)" stroke="#2997ff" stroke-opacity="0.6" stroke-width="1.8"/>
+    <rect x="24" y="22" width="48" height="48" rx="14" fill="#2997ff" fill-opacity="0.16" stroke="#64d2ff" stroke-opacity="0.5"/>
+    <text x="48" y="54" font-family="sans-serif" font-size="24" text-anchor="middle">🤖</text>
+    <text x="86" y="45" font-family="Outfit, sans-serif" font-size="18" font-weight="700" fill="#f5f5f7">LangGraph Agent</text>
+    <text x="86" y="66" font-family="ui-monospace, Menlo, monospace" font-size="12" fill="#64d2ff">On-Premise Qwen LLM</text>
+    <line x1="24" y1="90" x2="241" y2="90" stroke="#ffffff" stroke-opacity="0.08"/>
+    <text x="24" y="118" font-family="Outfit, sans-serif" font-size="13.5" fill="#d1d1d6">1. Parse date, host &amp; intent</text>
+    <text x="24" y="144" font-family="Outfit, sans-serif" font-size="13.5" fill="#d1d1d6">2. Select diagnostic tool(s)</text>
+    <text x="24" y="170" font-family="Outfit, sans-serif" font-size="13.5" fill="#d1d1d6">3. Correlate server &amp; net logs</text>
+    <text x="24" y="196" font-family="Outfit, sans-serif" font-size="13.5" fill="#30d158">4. Synthesize incident answer</text>
+  </g>
+
+  <!-- Loop arrows Agent <-> Tools -->
+  <path d="M 597 290 C 645 270, 665 270, 706 286" fill="none" stroke="#64d2ff" stroke-width="2.5" marker-end="url(#arrCyan)"/>
+  <text x="652" y="264" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#64d2ff" text-anchor="middle">tool_call</text>
+  <path d="M 706 376 C 665 394, 645 394, 597 374" fill="none" stroke="#2997ff" stroke-width="2.5" stroke-dasharray="6 4" marker-end="url(#arrBlue)"/>
+  <text x="652" y="408" font-family="ui-monospace, Menlo, monospace" font-size="11.5" fill="#a1a1a6" text-anchor="middle">observations</text>
+
+  <!-- Tools Node -->
+  <g transform="translate(716, 200)">
+    <rect width="260" height="260" rx="24" fill="url(#card2)" stroke="#64d2ff" stroke-opacity="0.45"/>
+    <text x="24" y="40" font-family="Outfit, sans-serif" font-size="16" font-weight="700" fill="#64d2ff" letter-spacing="0.6">DIAGNOSTIC TOOLS</text>
+    <g transform="translate(20, 58)">
+      <rect width="220" height="52" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="16" y="23" font-family="Outfit, sans-serif" font-size="13" font-weight="600" fill="#f5f5f7">🖥️ Server Activity Logs</text>
+      <text x="16" y="41" font-family="Outfit, sans-serif" font-size="11.5" fill="#86868b">Events, timestamps &amp; PIC lookup</text>
+    </g>
+    <g transform="translate(20, 122)">
+      <rect width="220" height="52" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="16" y="23" font-family="Outfit, sans-serif" font-size="13" font-weight="600" fill="#f5f5f7">🌐 Network Device Logs</text>
+      <text x="16" y="41" font-family="Outfit, sans-serif" font-size="11.5" fill="#86868b">Switches, firewall &amp; packet traces</text>
+    </g>
+    <g transform="translate(20, 186)">
+      <rect width="220" height="52" rx="12" fill="#ffffff" fill-opacity="0.04" stroke="#ffffff" stroke-opacity="0.1"/>
+      <text x="16" y="23" font-family="Outfit, sans-serif" font-size="13" font-weight="600" fill="#f5f5f7">🔗 Cross-System Correlator</text>
+      <text x="16" y="41" font-family="Outfit, sans-serif" font-size="11.5" fill="#86868b">Join host + date + operator events</text>
+    </g>
+  </g>
+
+  <!-- Agent to __end__ -->
+  <path d="M 464 445 L 464 528 L 998 528 L 998 460" fill="none" stroke="#30d158" stroke-width="2.2" marker-end="url(#arrBlue)" opacity="0"/>
+  <path d="M 464 445 L 464 525 L 1030 525" fill="none" stroke="#30d158" stroke-width="2.2"/>
+  <g transform="translate(1030, 497)">
+    <rect width="124" height="56" rx="28" fill="#10291b" stroke="#30d158" stroke-opacity="0.6"/>
+    <text x="62" y="34" font-family="ui-monospace, Menlo, monospace" font-size="15" font-weight="600" fill="#30d158" text-anchor="middle">__end__</text>
+  </g>
+  <rect x="615" y="509" width="270" height="32" rx="16" fill="#0f1713" stroke="#30d158" stroke-opacity="0.3"/>
+  <text x="750" y="530" font-family="Outfit, sans-serif" font-size="12" fill="#a7f3bd" text-anchor="middle">Streamlit UI + Step-by-Step Run Trace</text>
+
+  <!-- Demo highlight -->
+  <text x="64" y="618" font-family="Outfit, sans-serif" font-size="12.5" fill="#86868b">Live demoed to PT Bank Central Asia Tbk Networking Team · Python · LangGraph · LangChain · On-Prem Qwen · Streamlit · Docker</text>
+</svg>

@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" width="1200" height="675" role="img" aria-label="Enterprise Learning AI Assistant Architecture Diagram">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="15%" r="65%">
+      <stop offset="0%" stop-color="#2997ff" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#0d0d12" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#2997ff"/>
+      <stop offset="100%" stop-color="#64d2ff"/>
+    </linearGradient>
+    <linearGradient id="cardBg" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#151720"/>
+      <stop offset="100%" stop-color="#0c0d13"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#2997ff"/>
+    </marker>
+    <marker id="arrowGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 1 L 10 5 L 0 9 z" fill="#30d158"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="675" fill="#07070b"/>
+  <rect width="1200" height="675" fill="url(#bgGlow)"/>
+
+  <!-- Subtle grid -->
+  <g stroke="#ffffff" stroke-opacity="0.035" stroke-width="1">
+    <path d="M0 112.5H1200M0 225H1200M0 337.5H1200M0 450H1200M0 562.5H1200"/>
+    <path d="M150 0V675M300 0V675M450 0V675M600 0V675M750 0V675M900 0V675M1050 0V675"/>
+  </g>
+
+  <!-- Header -->
+  <rect x="64" y="48" width="290" height="32" rx="16" fill="#ff9f0a" fill-opacity="0.12" stroke="#ff9f0a" stroke-opacity="0.35"/>
+  <text x="209" y="69" font-family="Outfit, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#ffb340" text-anchor="middle" letter-spacing="1.2">CONFIDENTIAL ENTERPRISE ARCHITECTURE</text>
+  <text x="64" y="122" font-family="Outfit, -apple-system, sans-serif" font-size="30" font-weight="700" fill="#f5f5f7">Enterprise Learning &amp; Content AI Assistant</text>
+  <text x="64" y="152" font-family="Outfit, -apple-system, sans-serif" font-size="15" fill="#a1a1a6">On-Premise RAG &amp; Multi-PDF Module Generation Pipeline · PT Bank Central Asia Tbk</text>
+
+  <!-- Nodes Row 1 -->
+  <!-- Node 1: User Input -->
+  <g transform="translate(64, 215)">
+    <rect width="210" height="190" rx="20" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <rect x="20" y="20" width="44" height="44" rx="12" fill="#2997ff" fill-opacity="0.15" stroke="#2997ff" stroke-opacity="0.4"/>
+    <text x="42" y="49" font-family="sans-serif" font-size="22" text-anchor="middle">📄</text>
+    <text x="20" y="96" font-family="Outfit, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f5f5f7">Inputs &amp; Filters</text>
+    <text x="20" y="122" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Employee Query</text>
+    <text x="20" y="143" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Rank / Competency</text>
+    <text x="20" y="164" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Multi-PDF Uploads</text>
+  </g>
+
+  <!-- Arrow 1 -->
+  <line x1="274" y1="310" x2="322" y2="310" stroke="#2997ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Node 2: PII Masking -->
+  <g transform="translate(332, 215)">
+    <rect width="205" height="190" rx="20" fill="url(#cardBg)" stroke="#30d158" stroke-opacity="0.35"/>
+    <rect x="20" y="20" width="44" height="44" rx="12" fill="#30d158" fill-opacity="0.15" stroke="#30d158" stroke-opacity="0.4"/>
+    <text x="42" y="49" font-family="sans-serif" font-size="22" text-anchor="middle">🛡️</text>
+    <text x="20" y="96" font-family="Outfit, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f5f5f7">PII Masking Layer</text>
+    <text x="20" y="122" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Redacts Sensitive Data</text>
+    <text x="20" y="143" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Banking Compliance</text>
+    <text x="20" y="164" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Audit-Safe Pre-Filter</text>
+  </g>
+
+  <!-- Arrow 2 -->
+  <line x1="537" y1="310" x2="585" y2="310" stroke="#2997ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Node 3: LangChain + On-Prem LLM -->
+  <g transform="translate(595, 200)">
+    <rect width="245" height="220" rx="22" fill="url(#cardBg)" stroke="#2997ff" stroke-opacity="0.5" stroke-width="1.5"/>
+    <rect x="22" y="22" width="48" height="48" rx="14" fill="url(#accent)" fill-opacity="0.2" stroke="#64d2ff" stroke-opacity="0.5"/>
+    <text x="46" y="54" font-family="sans-serif" font-size="24" text-anchor="middle">🧠</text>
+    <text x="22" y="102" font-family="Outfit, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#64d2ff">LangChain + On-Prem</text>
+    <text x="22" y="124" font-family="Outfit, -apple-system, sans-serif" font-size="17" font-weight="700" fill="#f5f5f7">Qwen LLM Engine</text>
+    <text x="22" y="152" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Private Infrastructure</text>
+    <text x="22" y="173" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Structured Prompts</text>
+    <text x="22" y="194" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• 500–5,000 Word Modules</text>
+  </g>
+
+  <!-- Arrow 3 -->
+  <line x1="840" y1="310" x2="888" y2="310" stroke="#2997ff" stroke-width="2.5" marker-end="url(#arrow)"/>
+
+  <!-- Node 4: Outputs -->
+  <g transform="translate(898, 215)">
+    <rect width="238" height="190" rx="20" fill="url(#cardBg)" stroke="#ffffff" stroke-opacity="0.12"/>
+    <rect x="20" y="20" width="44" height="44" rx="12" fill="#64d2ff" fill-opacity="0.15" stroke="#64d2ff" stroke-opacity="0.4"/>
+    <text x="42" y="49" font-family="sans-serif" font-size="22" text-anchor="middle">✨</text>
+    <text x="20" y="96" font-family="Outfit, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#f5f5f7">Enterprise Outputs</text>
+    <text x="20" y="122" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Course Recommendations</text>
+    <text x="20" y="143" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• TOC &amp; Chapter Modules</text>
+    <text x="20" y="164" font-family="Outfit, -apple-system, sans-serif" font-size="13" fill="#a1a1a6">• Internal Web Portal UI</text>
+  </g>
+
+  <!-- Bottom Infrastructure Bar -->
+  <line x1="717" y1="420" x2="717" y2="480" stroke="#30d158" stroke-width="2" stroke-dasharray="6 5" marker-end="url(#arrowGreen)"/>
+  <g transform="translate(180, 492)">
+    <rect width="840" height="84" rx="18" fill="#101219" stroke="#ffffff" stroke-opacity="0.1"/>
+    <text x="40" y="34" font-family="Outfit, -apple-system, sans-serif" font-size="12" font-weight="700" fill="#2997ff" letter-spacing="1.2">INFRASTRUCTURE &amp; OBSERVABILITY</text>
+    <g transform="translate(40, 48)">
+      <rect width="140" height="24" rx="12" fill="#2997ff" fill-opacity="0.12" stroke="#2997ff" stroke-opacity="0.25"/>
+      <text x="70" y="16" font-family="Outfit, sans-serif" font-size="12" fill="#d2e9ff" text-anchor="middle">PostgreSQL DB</text>
+      <rect x="156" width="150" height="24" rx="12" fill="#30d158" fill-opacity="0.12" stroke="#30d158" stroke-opacity="0.25"/>
+      <text x="231" y="16" font-family="Outfit, sans-serif" font-size="12" fill="#c8f7d6" text-anchor="middle">Production Logging</text>
+      <rect x="322" width="128" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="386" y="16" font-family="Outfit, sans-serif" font-size="12" fill="#f5f5f7" text-anchor="middle">Streamlit UI</text>
+      <rect x="466" width="120" height="24" rx="12" fill="#ffffff" fill-opacity="0.06" stroke="#ffffff" stroke-opacity="0.14"/>
+      <text x="526" y="16" font-family="Outfit, sans-serif" font-size="12" fill="#f5f5f7" text-anchor="middle">Docker</text>
+      <rect x="602" width="158" height="24" rx="12" fill="#ff9f0a" fill-opacity="0.1" stroke="#ff9f0a" stroke-opacity="0.3"/>
+      <text x="681" y="16" font-family="Outfit, sans-serif" font-size="12" fill="#ffd180" text-anchor="middle">App Name Censored</text>
+    </g>
+  </g>
+  <text x="600" y="628" font-family="Outfit, -apple-system, sans-serif" font-size="12" fill="#86868b" text-anchor="middle">Simplified schematic recreated for portfolio display · Source code &amp; internal app identifiers are confidential under NDA</text>
+</svg>
