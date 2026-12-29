@@ -58,7 +58,7 @@ export const PROFILE = {
   profileDetails: [
     { label: "Focus", value: "Agentic AI · NLP · CV · iOS" },
     { label: "Based in", value: "Surabaya, Indonesia" },
-    { label: "Languages", value: "English (CEFR C1) · Indonesian" },
+    { label: "Languages", value: "English · Indonesian" },
     { label: "Speaking", value: "200+ Student Tech Talks" },
   ],
   education: [
