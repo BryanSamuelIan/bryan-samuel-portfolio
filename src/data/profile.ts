@@ -164,7 +164,7 @@ export const EXPERIENCES: ExperienceItem[] = [
         detail: "Bayes' theorem, regression modeling, statistical analysis in Python.",
       },
       {
-        role: "Data Analyst Intern (CAD)",
+        role: "Data Analyst Intern (Career Alumni Department)",
         period: "Jan – Feb 2025",
         detail: "Analyzed and presented university tracer studies and user surveys.",
       },
@@ -174,7 +174,7 @@ export const EXPERIENCES: ExperienceItem[] = [
         detail: "Mentored across Windows/Linux/macOS labs, proofs, and grading.",
       },
       {
-        role: "Data Analyst & Admin Support (CAD)",
+        role: "Data Analyst & Admin Support (Career Alumni Department)",
         period: "Jun – Sep 2024",
         detail: "Data cleaning, reporting, and alumni association web development.",
       },
