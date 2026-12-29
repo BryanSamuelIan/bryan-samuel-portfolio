@@ -61,7 +61,7 @@ export const PROFILE = {
   fullName: "Bryan Samuel",
   displayName: "Bryan Samuel",
   headline: "AI Engineer · Agentic Workflows · NLP & iOS Developer",
-  statusLabel: "Open to Work · AI & Software Engineering",
+  statusLabel: "Open to Work · AI & iOS Engineer",
   heroSummary:
     "AI Engineer and Apple Developer Academy alumnus building agentic LLM workflows, on-device computer vision systems, and native Apple apps. Previously an AI Engineer Intern at PT Bank Central Asia Tbk and Informatics graduate from Universitas Ciputra Surabaya (3.94 GPA, highest GPA in cohort).",
   location: "Surabaya, East Java, Indonesia",
