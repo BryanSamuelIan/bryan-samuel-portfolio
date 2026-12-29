@@ -78,33 +78,21 @@ function ProjectCard({
           </div>
         )}
 
-        {/* Top-right gallery count or confidential pill */}
-        <div className="absolute right-3.5 top-3.5 flex items-center gap-2">
-          {project.confidential && (
-            <span className="inline-flex items-center gap-1 rounded-full border border-[#ff9f0a]/40 bg-[#0d0d12]/85 px-2.5 py-1 text-[0.7rem] font-semibold text-[#ffb340] backdrop-blur-md">
-              <Lock className="h-3 w-3" />
-              Code Confidential
-            </span>
-          )}
-          {images.length > 1 && (
+        {/* Top-right gallery count pill */}
+        {images.length > 1 && (
+          <div className="absolute right-3.5 top-3.5">
             <span className="rounded-full border border-white/15 bg-[#0d0d12]/80 px-2.5 py-1 text-[0.7rem] font-medium text-[#f5f5f7] backdrop-blur-md">
               {images.length} images
             </span>
-          )}
-        </div>
+          </div>
+        )}
       </button>
 
       {/* Card Body */}
       <div className="flex flex-1 flex-col p-6">
         {/* Highlight badge */}
         <div className="mb-3 flex flex-wrap items-center gap-2">
-          <span
-            className={`inline-flex items-center rounded-full border px-3 py-1 text-[0.74rem] font-semibold ${
-              project.confidential
-                ? "border-[#ff9f0a]/30 bg-[#ff9f0a]/10 text-[#ffb340]"
-                : "border-[#2997ff]/25 bg-[#2997ff]/10 text-[#64d2ff]"
-            }`}
-          >
+          <span className="inline-flex items-center rounded-full border border-[#2997ff]/25 bg-[#2997ff]/10 px-3 py-1 text-[0.74rem] font-semibold text-[#64d2ff]">
             {project.badge}
           </span>
         </div>

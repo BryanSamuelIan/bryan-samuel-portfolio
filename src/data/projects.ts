@@ -376,7 +376,7 @@ export const PROJECTS: Project[] = [
     organization: "PT Bank Central Asia Tbk (BCA)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — Generative AI Engineer",
-    badge: "🔒 Code Confidential · On-Prem Qwen RAG",
+    badge: "🧠 On-Premise LLM · RAG & PII Masking",
     iconEmoji: "🛡️",
     confidential: true,
     confidentialNote:
@@ -403,7 +403,7 @@ export const PROJECTS: Project[] = [
     organization: "PT Bank Central Asia Tbk (BCA)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — Generative AI Engineer",
-    badge: "🔒 Code Confidential · LangGraph Agent",
+    badge: "🤖 LangGraph Agent · On-Premise LLM",
     iconEmoji: "🤖",
     confidential: true,
     confidentialNote:
@@ -430,7 +430,7 @@ export const PROJECTS: Project[] = [
     organization: "PT Bank Central Asia Tbk (BCA)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — Generative AI Engineer",
-    badge: "🔒 Code Confidential · VLM/OCR Pipeline",
+    badge: "📋 3-Stage VLM/OCR Pipeline · Flask",
     iconEmoji: "📋",
     confidential: true,
     confidentialNote:
@@ -456,7 +456,7 @@ export const PROJECTS: Project[] = [
     organization: "PT Bank Central Asia Tbk (BCA)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — Generative AI Engineer",
-    badge: "🔒 Code Confidential · Gemini TTS API",
+    badge: "🎙️ Gemini TTS · Multimodal API Gateway",
     iconEmoji: "🎙️",
     confidential: true,
     confidentialNote:
@@ -509,7 +509,7 @@ export const PROJECTS: Project[] = [
     organization: "PT Bank Central Asia Tbk (Exploration Track)",
     period: "Aug 2025 – Jan 2026",
     role: "IT Intern — AI Researcher",
-    badge: "🔒 Confidential R&D · n8n & HiAgent",
+    badge: "🔬 Enterprise R&D · n8n & HiAgent",
     iconEmoji: "🔬",
     confidential: true,
     confidentialNote:
