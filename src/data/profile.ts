@@ -249,7 +249,6 @@ export const SKILL_CATEGORIES: SkillCategory[] = [
       "PostgreSQL",
       "MySQL",
       "Laravel / PHP",
-      "Next.js / TypeScript",
       "n8n",
       "Scrapy",
       "Selenium",
