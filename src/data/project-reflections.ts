@@ -248,7 +248,8 @@ export const PROJECT_REFLECTIONS: Record<string, ProjectReflection> = {
       "Writing both a GDD and TDD for a game-jam sprint kept scope tight while building player movement, order serving, and progression logic in Unity (C#).",
     ],
     whatsNext: [
-      "Add more traditional Indonesian recipes, dynamic rush-hour difficulty curves, and localized audio cues.",
+      "As a game-jam build, the game hasn't been formally user-tested yet — a future iteration would start with structured playtesting to evaluate controls, pacing, and onboarding clarity.",
+      "Analyze playtest feedback and player drop-off points, then iterate on gameplay balance and UX based on those findings.",
     ],
   },
   flover: {
