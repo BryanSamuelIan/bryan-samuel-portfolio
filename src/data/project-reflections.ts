@@ -239,7 +239,6 @@ export const PROJECT_REFLECTIONS: Record<string, ProjectReflection> = {
       "Combining Streamlit with parameterized MySQL queries and pytest unit tests gave a fast, testable way to ship internal course-management workflows.",
     ],
     whatsNext: [
-      "Add role-based access control and automated course-capacity notifications.",
       "Containerize the app and database stack with Docker Compose for one-command setup.",
     ],
   },
