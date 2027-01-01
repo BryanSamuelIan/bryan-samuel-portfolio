@@ -153,9 +153,9 @@ export const PROJECT_SECTIONS: ProjectSectionMeta[] = [
     anchorId: "projects-web-games",
     emoji: "🌐",
     label: "Web & Games",
-    title: "Full-Stack Web, Android & Games",
+    title: "Apps, Web & Games",
     subtitle:
-      "Live EdTech platforms, course management tools, Android review apps, and Unity game-jam builds.",
+      "Interactive AI/mobile & Unity apps, live EdTech platforms, course management tools, and full-stack builds.",
   },
 ];
 
@@ -530,8 +530,8 @@ export const PROJECTS: Project[] = [
   {
     slug: "yucca-ai",
     title: "Yucca AI — 3D Voice-Interactive RAG Assistant",
-    section: "research",
-    tags: ["ai-data-science", "research"],
+    section: "web-games",
+    tags: ["ai-data-science"],
     organization: "Universitas Ciputra Surabaya",
     period: "Nov 2024 – Jan 2025",
     role: "Web Scraper & LLM/RAG Developer",
