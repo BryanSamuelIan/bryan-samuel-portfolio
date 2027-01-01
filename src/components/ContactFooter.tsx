@@ -124,9 +124,8 @@ export default function ContactFooter() {
         </div>
       </div>
 
-      <div className="mt-10 flex flex-col items-center justify-between gap-2 border-t border-white/[0.08] pt-6 text-center text-[0.82rem] text-[#86868b] sm:flex-row">
+      <div className="mt-10 flex items-center justify-center border-t border-white/[0.08] pt-6 text-center text-[0.82rem] text-[#86868b]">
         <p>© {new Date().getFullYear()} Bryan Samuel. All rights reserved.</p>
-        <p>Crafted with Next.js, TypeScript, Tailwind CSS &amp; Framer Motion</p>
       </div>
     </footer>
   );
