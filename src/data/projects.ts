@@ -534,7 +534,7 @@ export const PROJECTS: Project[] = [
     tags: ["ai-data-science"],
     organization: "Universitas Ciputra Surabaya",
     period: "Nov 2024 – Jan 2025",
-    role: "Web Scraper & LLM/RAG Developer",
+    role: "Web Scraper, RAG & FastAPI Backend Developer",
     badge: "🗣️ Voice RAG · LangChain + ChromaDB",
     iconEmoji: "🎙️",
     shortDescription:
@@ -542,12 +542,13 @@ export const PROJECTS: Project[] = [
     problem:
       "Prospective students often struggle to navigate scattered university web pages for admissions deadlines, scholarships, and program details.",
     functionalityAndArchitecture:
-      "Scraped university pages into a cleaned knowledge base indexed in ChromaDB vector storage. Incoming voice queries are transcribed with OpenAI Whisper, matched via top-3 similarity retrieval (0.7 threshold) in LangChain, answered by an OpenAI LLM, and voiced back via ElevenLabs inside a 3D Unity mobile avatar.",
+      "Scraped university pages into a cleaned knowledge base indexed in ChromaDB vector storage. Incoming voice queries are transcribed with OpenAI Whisper, sent to a FastAPI backend running top-3 similarity retrieval (0.7 threshold) in LangChain, answered by an OpenAI LLM, and voiced back via ElevenLabs inside a 3D Unity mobile avatar.",
     contributions: [
       "Built the web scraping pipeline and curated the university knowledge base.",
       "Implemented ChromaDB vector indexing and LangChain top-3 retrieval with a 0.7 similarity cutoff.",
+      "Built the FastAPI REST backend connecting the 3D Unity client to the RAG pipeline.",
     ],
-    techStack: ["Python", "LangChain", "ChromaDB", "OpenAI Whisper", "ElevenLabs", "Web Scraping", "Unity"],
+    techStack: ["Python", "FastAPI", "LangChain", "ChromaDB", "OpenAI API", "Web Scraping", "Unity"],
     links: {
       github: "https://github.com/BryanSamuelIan/langchain-rag-tutorial",
     },

@@ -155,11 +155,12 @@ export const PROJECT_REFLECTIONS: Record<string, ProjectReflection> = {
   "yucca-ai": {
     whatILearned: [
       "Scraping and cleaning noisy university web pages had the biggest downstream impact on RAG answer quality — far more than tweaking ChromaDB distance thresholds.",
-      "Combining OpenAI Whisper STT, LangChain retrieval (0.7 similarity cutoff), and ElevenLabs TTS taught me how to orchestrate end-to-end voice latency.",
+      "Exposing the LangChain + ChromaDB retrieval pipeline (0.7 similarity cutoff) through a clean FastAPI service decoupled RAG logic cleanly from the Unity client.",
+      "Reading structured numerical data (like tuition fees and pricing tables) from raw Markdown RAG chunks is error-prone — LLMs handle numeric facts much better via structured lookups.",
     ],
     whatsNext: [
-      "Add scheduled incremental re-indexing so admissions and scholarship updates refresh automatically.",
-      "Benchmark lower-latency streaming voice pipelines to feel truly conversational on mobile.",
+      "Evolve the static RAG pipeline into an Agentic AI workflow using tool calling — adding structured table/database lookup and calculation tools so tuition fees, prices, and figures are queried and computed deterministically instead of parsed from Markdown.",
+      "Add scheduled incremental re-indexing so admissions and scholarship updates stay fresh automatically.",
     ],
   },
   "cyberbullying-bilstm": {
