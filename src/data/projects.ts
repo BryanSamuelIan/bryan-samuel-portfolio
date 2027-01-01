@@ -706,7 +706,7 @@ export const PROJECTS: Project[] = [
     title: "UC Entrepreneurial Test Website",
     section: "web-games",
     tags: ["web"],
-    organization: "Universitas Ciputra Surabaya (Prof. Jimmy Ellya Kurniawan)",
+    organization: "Universitas Ciputra Surabaya",
     period: "Sep 2024 – Jan 2025",
     role: "Backend Developer",
     badge: "🌐 Live EdTech Platform",
