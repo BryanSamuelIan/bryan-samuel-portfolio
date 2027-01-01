@@ -231,7 +231,7 @@ export const PROJECT_REFLECTIONS: Record<string, ProjectReflection> = {
     ],
     whatsNext: [
       "Add longitudinal cohort analytics dashboards for educators tracking student growth over time.",
-      "Improve mobile accessibility and automated test coverage for scoring edge cases.",
+      "Expand automated backend test coverage for assessment scoring edge cases.",
     ],
   },
   skillhub: {
