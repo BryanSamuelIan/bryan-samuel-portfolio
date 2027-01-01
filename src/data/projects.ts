@@ -19,30 +19,6 @@ export interface ProjectTagMeta {
 
 export const PROJECT_TAGS: ProjectTagMeta[] = [
   {
-    id: "ios-dev",
-    emoji: "📱",
-    label: "iOS Dev",
-    title: "iOS & Apple Platform Development",
-    subtitle:
-      "Native Swift, SwiftUI, Core ML, SpriteKit, MapKit, and CloudKit applications shipped for iOS, iPadOS, and macOS.",
-  },
-  {
-    id: "game-dev",
-    emoji: "🎮",
-    label: "Game Dev",
-    title: "Game Development",
-    subtitle:
-      "Interactive puzzle, educational, and 2D simulation games built with SpriteKit, SwiftUI, and Unity (C#).",
-  },
-  {
-    id: "web",
-    emoji: "🌐",
-    label: "Web",
-    title: "Web Development & Full-Stack",
-    subtitle:
-      "Full-stack websites, REST APIs, Streamlit web apps, and enterprise web platforms.",
-  },
-  {
     id: "ai-data-science",
     emoji: "🤖",
     label: "AI & Data Science",
@@ -73,6 +49,30 @@ export const PROJECT_TAGS: ProjectTagMeta[] = [
     title: "Research & Experiments",
     subtitle:
       "Peer-reviewed IJCCS publication, enterprise R&D benchmarking, NLP deep learning, and unsupervised ML studies.",
+  },
+  {
+    id: "ios-dev",
+    emoji: "📱",
+    label: "iOS Dev",
+    title: "iOS & Apple Platform Development",
+    subtitle:
+      "Native Swift, SwiftUI, Core ML, SpriteKit, MapKit, and CloudKit applications shipped for iOS, iPadOS, and macOS.",
+  },
+  {
+    id: "web",
+    emoji: "🌐",
+    label: "Web",
+    title: "Web Development & Full-Stack",
+    subtitle:
+      "Full-stack websites, REST APIs, Streamlit web apps, and enterprise web platforms.",
+  },
+  {
+    id: "game-dev",
+    emoji: "🎮",
+    label: "Game Dev",
+    title: "Game Development",
+    subtitle:
+      "Interactive puzzle, educational, and 2D simulation games built with SpriteKit, SwiftUI, and Unity (C#).",
   },
 ];
 

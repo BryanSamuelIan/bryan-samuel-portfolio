@@ -251,10 +251,10 @@ export default function ProjectsShowcase({
           Projects by <span className="text-gradient">Domain</span>
         </h2>
         <p className="mt-2 max-w-[680px] text-[0.98rem] text-[#a1a1a6]">
-          Each project is linked to multiple domain tags across iOS Dev, Game
-          Dev, Web, AI &amp; Data Science, Apple Developer Academy,
-          BCA (NDA-censored), and Research — click any tag or project to
-          explore architecture,{" "}
+          Each project is linked to multiple domain tags across AI &amp; Data
+          Science, Apple Developer Academy, BCA (NDA-censored), Research, iOS
+          Dev, Web, and Game Dev — click any tag or project to explore
+          architecture,{" "}
           <span className="text-[#f5f5f7]">What I Learned</span>, and{" "}
           <span className="text-[#f5f5f7]">What&apos;s Next</span>.
         </p>
