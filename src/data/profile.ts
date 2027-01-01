@@ -85,11 +85,6 @@ export const PROFILE = {
   ],
   education: [
     {
-      institution: "Apple Developer Academy @ UC Surabaya",
-      program: "iOS Developer Program (Challenge-Based Learning)",
-      period: "Mar 2026 – Dec 2026",
-    },
-    {
       institution: "Universitas Ciputra Surabaya",
       program:
         "Bachelor of Informatics, Specialization in Artificial Intelligence — 3.94/4.00 GPA (1st of 63 students)",

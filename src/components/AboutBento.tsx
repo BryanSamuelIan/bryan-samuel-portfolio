@@ -73,7 +73,7 @@ export default function AboutBento() {
           className="glass-card rounded-[24px] p-7 lg:col-span-6"
         >
           <h3 className="flex items-center gap-2.5 text-[1.15rem] font-semibold text-[#f5f5f7]">
-            <span aria-hidden="true">🎓</span> Education &amp; Academy
+            <span aria-hidden="true">🎓</span> Education
           </h3>
           <div className="mt-5 space-y-5">
             {PROFILE.education.map((edu) => (
